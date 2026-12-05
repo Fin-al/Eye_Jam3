@@ -1,16 +1,11 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
-
-public class window : MonoBehaviour
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+public class window : InherInteract
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+     
 }

@@ -6,7 +6,7 @@ using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class grabRotate : MonoBehaviour
+public class InherInteract : MonoBehaviour
 {
     [Header("DROP HERE")]
 
@@ -21,6 +21,7 @@ public class grabRotate : MonoBehaviour
     
     [Header("Settings")]
     protected string str;
+    protected bool interacting;
     protected float interactRange = 3f;
     protected float zoomSpeed = 4f;
     protected float charsPerSecond = 30f;
@@ -31,6 +32,7 @@ public class grabRotate : MonoBehaviour
     protected void Awake()
     {
         str = gameObject.name;
+        interacting = false;
     }
     protected void Start()
     {
@@ -43,17 +45,15 @@ public class grabRotate : MonoBehaviour
         if (dist <= interactRange )
         {
             ShowInteraction.instance.interact(str, true);
-            if (Input.GetKeyDown(KeyCode.E) && transform.eulerAngles.z < 160f)
+            if (Input.GetKeyDown(KeyCode.E) && !interacting)
             {
                 LookAtObj();
+                interacting=true;
             }
-            else if (transform.eulerAngles.z > 160f)
+            else if (Input.GetKeyDown(KeyCode.Q))
             {
-                Debug.Log($"Triggered MovingAway! z={transform.eulerAngles.z}, camOriginalPos={camOriginalPos}");
+                
                 MovingAway();
-                
-                Debug.Log("roate DONE");
-                
 
             }
 
@@ -84,8 +84,8 @@ public class grabRotate : MonoBehaviour
         if (playerController != null) playerController.enabled = true;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
-        
-       // if (GameManager.Instance != null) GameManager.Instance.offComp();
+        interacting = false;
+        // if (GameManager.Instance != null) GameManager.Instance.offComp();
     }
     protected virtual void LookAtObj()
     {

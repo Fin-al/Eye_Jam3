@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: New Player Object
   m_EditorClassIdentifier: Assembly-CSharp::PlayerObject
   walkSpeed: 3
-  runSpeed: 6
-  jumpPower: 5
+  runSpeed: 3
+  jumpPower: 0
   gravity: 10
-  TimeSinceStep: 1
+  TimeSinceStep: 1.4054038049653172
   StepCoolDowntime: 1
   lookSpeed: 2
   lookXLimit: 90
