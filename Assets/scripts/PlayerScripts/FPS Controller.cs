@@ -132,7 +132,7 @@ public class FPSController : MonoBehaviour
         else
         {
 
-            characterController.height = 2f;
+            characterController.height = 1.7f;
             characterController.center = Vector3.zero;
         }
 

@@ -13,8 +13,9 @@ public class InherInteract : MonoBehaviour
     public Camera mainCamera;
     public Transform focusPoint;
     public FPSController playerController;
-   // public CameraBob CameraBob;
- 
+    public float interactRange = 3f;
+    // public CameraBob CameraBob;
+
     protected Transform player;
     protected Vector3 camOriginalPos;
     protected Quaternion camOriginalRot;
@@ -22,7 +23,7 @@ public class InherInteract : MonoBehaviour
     [Header("Settings")]
     protected string str;
     protected bool interacting;
-    protected float interactRange = 3f;
+    
     protected float zoomSpeed = 4f;
     protected float charsPerSecond = 30f;
     protected float rotationSpeed = 1f;
@@ -95,8 +96,7 @@ public class InherInteract : MonoBehaviour
         camOriginalRot = mainCamera.transform.rotation;
 
         if (playerController != null) playerController.enabled = false;
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
+ 
         
 
 
