@@ -128,7 +128,7 @@ Material:
     - _Metallic: 0
     - _MidLimit: 0.54
     - _OcclusionStrength: 1
-    - _OutlineThreshold: 0.52
+    - _OutlineThreshold: 1.3
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
