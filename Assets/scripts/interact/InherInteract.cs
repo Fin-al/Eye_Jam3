@@ -45,15 +45,17 @@ public class InherInteract : MonoBehaviour
         float dist = Vector3.Distance(transform.position, player.position);
         if (dist <= interactRange )
         {
+            ShowInteraction.instance.changeInteract("Press E to Interact");
             ShowInteraction.instance.interact(str, true);
             if (Input.GetKeyDown(KeyCode.E) && !interacting)
             {
+                ShowInteraction.instance.changeInteract("Press Q to exit");
                 LookAtObj();
                 interacting=true;
             }
-            else if (Input.GetKeyDown(KeyCode.Q))
+            else if (Input.GetKeyDown(KeyCode.Q) && interacting)
             {
-                
+                interacting = false;
                 MovingAway();
 
             }
@@ -96,7 +98,8 @@ public class InherInteract : MonoBehaviour
         camOriginalRot = mainCamera.transform.rotation;
 
         if (playerController != null) playerController.enabled = false;
- 
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
         
 
 

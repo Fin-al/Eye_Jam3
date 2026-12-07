@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
@@ -12,5 +13,13 @@ public class MainMenu : MonoBehaviour
     void Update()
     {
         
+    }
+    public void startGame()
+    {
+        SceneManager.LoadSceneAsync(1);
+    }
+    public void quit()
+    {
+        Application.Quit();
     }
 }
