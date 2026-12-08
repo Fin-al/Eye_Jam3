@@ -43,4 +43,8 @@ public class ShowInteraction : MonoBehaviour
     {
         interaction.text = s;
     }
+    public void dotonOrOFF(bool b)
+    {
+        dot.gameObject.SetActive(b);
+    }
 }

@@ -25,7 +25,7 @@ public class InherInteract : MonoBehaviour
     protected bool interacting;
     
     protected float zoomSpeed = 4f;
-    protected float charsPerSecond = 30f;
+  
     protected float rotationSpeed = 1f;
 
 

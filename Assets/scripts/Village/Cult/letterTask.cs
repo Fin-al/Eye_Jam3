@@ -1,0 +1,70 @@
+using TMPro;
+using UnityEngine;
+
+public class letterTask : MonoBehaviour
+{
+    public GameManager GameManager;
+    public GameObject taskParent;
+    public TMP_Text task;
+    public string letter1,letter2,letter3,letter4;
+    private bool isLetter;
+    void Start()
+    {
+        isLetter = false;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Q) && isLetter)
+        {
+            isLetter = false;
+            ShowInteraction.instance.changeInteract("Press E to Interact");
+            taskParent.SetActive(false);
+            ShowInteraction.instance.interact("task", false);
+            ShowInteraction.instance.dotonOrOFF(true);
+       
+
+
+        }
+    }
+    public void popLetter()
+    {
+        ShowInteraction.instance.changeInteract("Press Q to Exit");
+        taskParent.SetActive(true);
+        ShowInteraction.instance.interact("task", true);
+        ShowInteraction.instance.dotonOrOFF(false);
+        isLetter = true;
+        switch (GameManager.gameStatus)
+        {
+            case 1:
+                {
+                    task.text = letter1;
+                    break;
+                }
+                case 2:
+                {
+                    task.text = letter2;
+                    break;
+                }
+            case 3:
+                {
+                    task.text = letter3;
+                    break;
+                }
+            case 4:
+                {
+                    task.text = letter4;
+                    break;
+                }
+                default:
+                {
+                    ShowInteraction.instance.changeInteract("Press E to Interact");
+                    taskParent.SetActive(false);
+                    ShowInteraction.instance.interact("task", false);
+                    ShowInteraction.instance.dotonOrOFF(true);
+                    break;
+                }
+        }
+    }
+}
