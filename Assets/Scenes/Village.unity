@@ -18680,13 +18680,14 @@ GameObject:
   - component: {fileID: 1472590183}
   - component: {fileID: 1472590182}
   - component: {fileID: 1472590181}
+  - component: {fileID: 1472590184}
   m_Layer: 0
   m_Name: door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1472590180
 Transform:
   m_ObjectHideFlags: 0
@@ -18781,6 +18782,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1472590179}
   m_Mesh: {fileID: 5779197439840542771, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!95 &1472590184
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1472590179}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f99afdc01dd42364188f9d9607f8abbf, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1483898032
 GameObject:
   m_ObjectHideFlags: 0
