@@ -1893,6 +1893,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1472590180}
+  - {fileID: 634162181}
   m_Father: {fileID: 969687146}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!64 &334124811
@@ -4077,6 +4078,37 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 620420648}
   m_Mesh: {fileID: 3666856780930407792, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &634162180
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 634162181}
+  m_Layer: 0
+  m_Name: lookatDoor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &634162181
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 634162180}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0.7071068, z: 0, w: 0}
+  m_LocalPosition: {x: 0.00085, y: -0.00069, z: 0.01227}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 334124810}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 90}
 --- !u!1 &646735813
 GameObject:
   m_ObjectHideFlags: 0
@@ -18679,6 +18711,7 @@ GameObject:
   - component: {fileID: 1472590180}
   - component: {fileID: 1472590183}
   - component: {fileID: 1472590182}
+  - component: {fileID: 1472590185}
   - component: {fileID: 1472590181}
   - component: {fileID: 1472590184}
   m_Layer: 0
@@ -18804,6 +18837,22 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1472590185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1472590179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ddd82e350741594da73779bc341d211, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::door
+  mainCamera: {fileID: 330585545}
+  focusPoint: {fileID: 634162181}
+  playerController: {fileID: 1036333023}
+  interactRange: 2.5
 --- !u!1 &1483898032
 GameObject:
   m_ObjectHideFlags: 0
