@@ -10,12 +10,13 @@ public class ShowInteraction : MonoBehaviour
     public static ShowInteraction instance;
     public Texture2D cursor;
     public TMP_Text interaction,dot;
+    public GameObject textparent;
     [SerializeField] private string Owner = null;
     // Start is called before the first frame update
     private void Awake()
     {
         instance = this;
-        interaction.gameObject.SetActive(false);
+        textparent.SetActive(false);
         dot.gameObject.SetActive(true);
     }
     
@@ -25,7 +26,7 @@ public class ShowInteraction : MonoBehaviour
         if (b)
         {
             dot.gameObject.SetActive(false);
-            interaction.gameObject.SetActive(true);
+            textparent.SetActive(true);
             Owner = owner;
         //    Cursor.visible = true;
         //    Cursor.SetCursor(cursor, Vector2.zero, CursorMode.ForceSoftware);
@@ -34,7 +35,7 @@ public class ShowInteraction : MonoBehaviour
         {
             //Cursor.visible = false;
             //Cursor.SetCursor(null, Vector2.zero, CursorMode.ForceSoftware);
-            interaction.gameObject.SetActive(false);
+            textparent.SetActive(false);
              dot.gameObject.SetActive(true);
         }
     }

@@ -20,7 +20,7 @@ public class GameManager : MonoBehaviour
         {
             ShowInteraction.instance.changeInteract("Press any button to exit");
             ShowInteraction.instance.interact("letter", true);
-            StartCoroutine(readLetter());
+            StartCoroutine("readLetter");
             isLetter = false;
         }
         else if (gameStatus == 2)
@@ -44,7 +44,7 @@ public class GameManager : MonoBehaviour
         {
             gameStatus = 1;
             isLetter = false;
-            StartCoroutine(readLetter());
+            StartCoroutine("readLetter");
             ShowInteraction.instance.changeInteract("Press any button to exit");
             ShowInteraction.instance.interact("letter", true);
             playerSaving.SaveGame();
@@ -56,19 +56,22 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         if (Input.anyKey && !isLetter) {
-            StopCoroutine(readLetter());
+            StopCoroutine("readLetter");
             ShowInteraction.instance.interact("letter", false);
             if (playerController != null) playerController.enabled = true;
-            isLetter= true;
-            Destroy(letter);
+            ShowInteraction.instance.changeInteract("Press e to Interact");
+            isLetter = true;
+            letter.SetActive(false);
         }
     }
     IEnumerator readLetter()
     {
         if (playerController != null) playerController.enabled = false;
         yield return new WaitForSeconds(10f);
-        Destroy(letter);
+        letter.SetActive(false);
         ShowInteraction.instance.interact("letter", false);
+        ShowInteraction.instance.changeInteract("Press e to Interact");
+        Debug.Log("bye LETTER");
         if (playerController != null) playerController.enabled = true;
     }
 }
