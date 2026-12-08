@@ -8,6 +8,7 @@ public class letterTask : MonoBehaviour
     public TMP_Text task;
     public string letter1,letter2,letter3,letter4;
     private bool isLetter;
+    public closet closet;
     void Start()
     {
         isLetter = false;
@@ -35,6 +36,7 @@ public class letterTask : MonoBehaviour
         ShowInteraction.instance.interact("task", true);
         ShowInteraction.instance.dotonOrOFF(false);
         isLetter = true;
+        closet.changeLetterBool(true);
         switch (GameManager.gameStatus)
         {
             case 1:

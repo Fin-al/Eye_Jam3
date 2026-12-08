@@ -25,7 +25,7 @@ public class door : InherInteract
     public string[] pages;
     //public List<(string key,int value)> terminalChoice = new List<(string,int)>();// TENO THIS IS THE PAGES
 
-    private float charsPerSecond = 15f;
+    private float charsPerSecond = 17f;
     private bool isOpen;
     private bool isTyping;
     private int currentPage;
@@ -95,9 +95,9 @@ public class door : InherInteract
 
     }
 
-    public void changeMan(bool b)
+    public bool changeMan
     {
-        isSomeoneOutside = b;
+         get { return isSomeoneOutside; } set { isSomeoneOutside = value; } 
     }
 
     // hook these two up to UI buttons later
