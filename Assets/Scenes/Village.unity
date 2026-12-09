@@ -19666,14 +19666,10 @@ MonoBehaviour:
   terminalCanvas: {fileID: 1615111097}
   letterTask: {fileID: 1507397011}
   pages:
-  - 'Welcome My Child, I have been told you''ve been seeking for SALVATION, fear
-    not child of the Gods, your prayers have been heard.                                 '
-  - 'Please forgive us on this child, we wish you could join with the rest of us,
-    but a follower of the false king has been found in our flock.                                '
-  - 'You must live isolated from our flock until our Elders and the Gods see you
-    as a true believer.                                              '
-  - 'Read these ancient text from our forefathers, follow them to become one of us
-    and soon you will be welcomed in our flock.                                              '
+  - ' '
+  - ' '
+  - ' '
+  - ' '
   - 
 --- !u!1 &1483898032
 GameObject:
@@ -25234,7 +25230,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1625427757}
   - component: {fileID: 1625427759}
-  - component: {fileID: 1625427758}
+  - component: {fileID: 1625427761}
+  - component: {fileID: 1625427760}
   m_Layer: 0
   m_Name: Feather
   m_TagString: Untagged
@@ -25257,28 +25254,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1521880184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!64 &1625427758
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1625427756}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
 --- !u!212 &1625427759
 SpriteRenderer:
   serializedVersion: 2
@@ -25338,6 +25313,41 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1625427760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1625427756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9fc71ad9301dee44b4e4501ec2c68ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::clothes
+  ID: 1
+  closet: {fileID: 782684989}
+--- !u!65 &1625427761
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1625427756}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 0.2}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1639378642
 GameObject:
   m_ObjectHideFlags: 0
@@ -25850,7 +25860,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1713563996}
   - component: {fileID: 1713563998}
-  - component: {fileID: 1713563997}
+  - component: {fileID: 1713564000}
+  - component: {fileID: 1713563999}
   m_Layer: 0
   m_Name: Robes
   m_TagString: Untagged
@@ -25873,28 +25884,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1521880184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!64 &1713563997
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1713563995}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
 --- !u!212 &1713563998
 SpriteRenderer:
   serializedVersion: 2
@@ -25954,6 +25943,41 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1713563999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713563995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9fc71ad9301dee44b4e4501ec2c68ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::clothes
+  ID: 3
+  closet: {fileID: 782684989}
+--- !u!65 &1713564000
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1713563995}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 0.2}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1732364188
 GameObject:
   m_ObjectHideFlags: 0
@@ -28152,7 +28176,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2017801237}
   - component: {fileID: 2017801239}
-  - component: {fileID: 2017801238}
+  - component: {fileID: 2017801241}
+  - component: {fileID: 2017801240}
   m_Layer: 0
   m_Name: Wicker Shirt
   m_TagString: Untagged
@@ -28175,28 +28200,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1521880184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!64 &2017801238
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2017801236}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
 --- !u!212 &2017801239
 SpriteRenderer:
   serializedVersion: 2
@@ -28256,6 +28259,41 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2017801240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2017801236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9fc71ad9301dee44b4e4501ec2c68ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::clothes
+  ID: 2
+  closet: {fileID: 782684989}
+--- !u!65 &2017801241
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2017801236}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 0.2}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &2039442270
 GameObject:
   m_ObjectHideFlags: 0
