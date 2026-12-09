@@ -10,6 +10,7 @@ public class clothes : MonoBehaviour
     public static Queue<GameObject> Actions = new Queue<GameObject>();
     public GameObject canvas;
     public TMP_Text text;
+    public string str1, str2, str3;
     //public GameObject label;
     private void Awake()
     {
@@ -66,17 +67,17 @@ public class clothes : MonoBehaviour
         {
             case 1:
                 {
-                    text.text = gameObject.name +": This is a feather shirt";
+                    text.text = gameObject.name +str1;
                     break;
                 }
             case 2:
                 {
-                    text.text = gameObject.name + ": Tough like a bear and heavy like a today's worth of hay labor.";
+                    text.text = gameObject.name + str2;
                     break;
                 }
             case 3:
                 {
-                    text.text = gameObject.name + ": Traditional robes used for gatherings and memorials.";
+                    text.text = gameObject.name +str3;
                     break;
                 }
             default: { break; }

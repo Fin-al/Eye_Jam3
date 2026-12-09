@@ -22,51 +22,60 @@ public class torch : MonoBehaviour
             switch (s)
             {
                 case "torchOnWall":
-                    {
+                    {if(!grabbed){
+                        ShowInteraction.instance.changeInteract("Press E to grab torch");
                         ShowInteraction.instance.interact("torch", true);
-                        if (Input.GetKeyDown(KeyCode.E))
-                        {
-                            
-                            torchOnwall.SetActive(false);
-                            torchhand.SetActive(true);
-                            grabbed = true;
+                            if (Input.GetKeyDown(KeyCode.E))
+                            {
+
+                                torchOnwall.SetActive(false);
+                                torchhand.SetActive(true);
+                                grabbed = true;
+                            }
                         }
                         break;
                     }
                 case "torchholder":
-                    {
+                    { if(grabbed){
+                        ShowInteraction.instance.changeInteract("Press E to hang torch");
                         ShowInteraction.instance.interact("torch", true);
-                        if (Input.GetKeyDown(KeyCode.E) && grabbed)
-                        {
-                            torchBack();
-                            grabbed = false;
+                            if (Input.GetKeyDown(KeyCode.E)  )
+                            {
+                                torchBack();
+                                grabbed = false;
+                            }
                         }
                             break;
                     }
                 case "candle1":
-                    {
-                        ShowInteraction.instance.interact("torch", true);
-                        if (Input.GetKeyDown(KeyCode.E) && grabbed&& candles)
+                    {if (candles)
                         {
-                            candle1.SetActive(true);
+                            ShowInteraction.instance.changeInteract("Press E to spread his love");
+                            ShowInteraction.instance.interact("torch", true);
+                            if (Input.GetKeyDown(KeyCode.E) && grabbed  )
+                            {
+                                candle1.SetActive(true);
 
+                            }
                         }
-                        ShowInteraction.instance.interact("torch", true);
                         break;
                     }
                 case "candle2":
-                    {
+                    {if(candles){
+                        ShowInteraction.instance.changeInteract("Press E to spread his love");
                         ShowInteraction.instance.interact("torch", true);
-                        if (Input.GetKeyDown(KeyCode.E) && grabbed && candles)
-                        {
-                            candle2.SetActive(true);
-                            
+                            if (Input.GetKeyDown(KeyCode.E) && grabbed)
+                            {
+                                candle2.SetActive(true);
+
+                            }
                         }
-                        ShowInteraction.instance.interact("torch", true);
+                        
                         break;
                     }
                 default:
                     {
+                        ShowInteraction.instance.changeInteract("Press E to Interact");
                         ShowInteraction.instance.interact("torch", false);
                         break;
                     }

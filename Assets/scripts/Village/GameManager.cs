@@ -73,7 +73,7 @@ public class GameManager : MonoBehaviour
         {
             letter.SetActive(false);
             ShowInteraction.instance.interact("letter", false);
-            ShowInteraction.instance.changeInteract("Press e to Interact");
+            ShowInteraction.instance.changeInteract("Press E to Interact");
             ShowInteraction.instance.dotonOrOFF(true);
             Debug.Log("bye LETTER");
             if (playerController != null) playerController.enabled = true;
