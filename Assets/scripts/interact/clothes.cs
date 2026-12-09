@@ -7,6 +7,7 @@ public class clothes : MonoBehaviour
     public closet closet;
     public static int count;
     public static Queue<GameObject> Actions = new Queue<GameObject>();
+    public GameObject label;
     private void Awake()
     {
         count = 0;
@@ -26,6 +27,8 @@ public class clothes : MonoBehaviour
     {
         if(closet.interact() && Input.GetKeyDown(KeyCode.Mouse0))
         {
+            Vector2 findMouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+            label.transform.position = findMouse;
             if (Actions.Count == 0)
             {
                 count++;
