@@ -2761,7 +2761,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: 0.01
   far clip plane: 1000
   field of view: 60
   orthographic: 0
@@ -8473,7 +8473,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &913697849
 Transform:
   m_ObjectHideFlags: 0
@@ -8483,8 +8483,8 @@ Transform:
   m_GameObject: {fileID: 913697848}
   serializedVersion: 2
   m_LocalRotation: {x: -0.4304593, y: 0.4304593, z: 0.56098557, w: 0.56098557}
-  m_LocalPosition: {x: 0.238, y: -0.697, z: 0.338}
-  m_LocalScale: {x: 70, y: 70, z: 69.999985}
+  m_LocalPosition: {x: 0.122, y: -0.275, z: 0.161}
+  m_LocalScale: {x: 25, y: 25, z: 25}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 146267873}
@@ -14879,7 +14879,7 @@ CapsuleCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 2
   m_Radius: 0.24
   m_Height: 2
@@ -27502,7 +27502,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1907484902
 Transform:
   m_ObjectHideFlags: 0
