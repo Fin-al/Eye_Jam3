@@ -25,7 +25,7 @@ public class InherInteract : MonoBehaviour
     protected bool interacting;
     
     protected float zoomSpeed = 4f;
-    protected float charsPerSecond = 30f;
+  
     protected float rotationSpeed = 1f;
 
 
@@ -45,7 +45,7 @@ public class InherInteract : MonoBehaviour
         float dist = Vector3.Distance(transform.position, player.position);
         if (dist <= interactRange )
         {
-            ShowInteraction.instance.changeInteract("Press E to Interact");
+            
             ShowInteraction.instance.interact(str, true);
             if (Input.GetKeyDown(KeyCode.E) && !interacting)
             {
@@ -56,6 +56,7 @@ public class InherInteract : MonoBehaviour
             else if (Input.GetKeyDown(KeyCode.Q) && interacting)
             {
                 interacting = false;
+                ShowInteraction.instance.changeInteract("Press E to Interact");
                 MovingAway();
 
             }
