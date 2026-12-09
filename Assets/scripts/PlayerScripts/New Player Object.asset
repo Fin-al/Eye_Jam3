@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae05715bfdcb33c47b2d8c4534ba4725, type: 3}
   m_Name: New Player Object
   m_EditorClassIdentifier: Assembly-CSharp::PlayerObject
-  walkSpeed: 3
-  runSpeed: 3
+  walkSpeed: 2
+  runSpeed: 2
   jumpPower: 0
   gravity: 10
-  TimeSinceStep: 1.4054038049653172
+  TimeSinceStep: 2.132677403278649
   StepCoolDowntime: 1
   lookSpeed: 2
   lookXLimit: 90

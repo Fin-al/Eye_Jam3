@@ -123,7 +123,7 @@ public class FPSController : MonoBehaviour
         //tilt camera
 
         #region Crouch
-        if (Input.GetKey(KeyCode.LeftControl))
+       /* if (Input.GetKey(KeyCode.LeftControl))
         {
 
             characterController.height = 0.5f;
@@ -134,7 +134,7 @@ public class FPSController : MonoBehaviour
 
             characterController.height = 1.7f;
             characterController.center = Vector3.zero;
-        }
+        }*/
 
         #endregion
 

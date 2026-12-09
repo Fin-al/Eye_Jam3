@@ -9,6 +9,7 @@ public class letterTask : MonoBehaviour
     public string letter1,letter2,letter3,letter4;
     private bool isLetter;
     public closet closet;
+    public torch torch;
     void Start()
     {
         isLetter = false;
@@ -37,6 +38,7 @@ public class letterTask : MonoBehaviour
         ShowInteraction.instance.dotonOrOFF(false);
         isLetter = true;
         closet.changeLetterBool(true);
+        torch.forCandles(true);
         switch (GameManager.gameStatus)
         {
             case 1:

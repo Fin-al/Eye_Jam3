@@ -2,11 +2,13 @@ using UnityEngine;
 
 public class closet : InherInteract
 {
+   
+    public Animator animator;
     private bool readLetter;
     
     protected void Awake()
     {
-        str = gameObject.name;
+        str = animator.gameObject.name;
         interacting = false;
         readLetter = false;
     }
@@ -16,32 +18,44 @@ public class closet : InherInteract
     }
     protected virtual void Update()
     {
-
-        float dist = Vector3.Distance(transform.position, player.position);
-        if (dist <= interactRange && readLetter)
+        float dist = Vector3.Distance(animator.transform.position, player.position);
+        Ray ray = new Ray(transform.position, transform.forward);
+        RaycastHit hit;
+        if (Physics.Raycast(ray, out hit, 4f))
         {
-
-            ShowInteraction.instance.interact(str, true);
-            if (Input.GetKeyDown(KeyCode.E) && !interacting)
+            
+            if ((hit.collider.gameObject.name.Equals("chest.cap") || hit.collider.gameObject.name.Equals("closetDoors2")) && readLetter)
             {
-                ShowInteraction.instance.changeInteract("Press Q to exit");
-                LookAtObj();
-                interacting = true;
+
+                ShowInteraction.instance.interact(str, true);
+                if (Input.GetKeyDown(KeyCode.E) && !interacting)
+                {
+                    ShowInteraction.instance.changeInteract("Press Q to exit");
+                    animator.ResetTrigger("ClosetClose");
+                    animator.SetTrigger("ClosetOpen");
+                    LookAtObj();
+                    interacting = true;
+
+                }
 
             }
             else if (Input.GetKeyDown(KeyCode.Q) && interacting)
             {
                 interacting = false;
                 ShowInteraction.instance.changeInteract("Press E to Interact");
+                animator.ResetTrigger("ClosetOpen");
+                animator.SetTrigger("ClosetClose");
                 MovingAway();
-
+                
             }
+            else if(dist>2f)
+            {
+                ShowInteraction.instance.interact(str, false);
+            }
+             
 
         }
-        else
-        {
-            ShowInteraction.instance.interact(str, false);
-        }
+
         return;
     }
     public bool interact()

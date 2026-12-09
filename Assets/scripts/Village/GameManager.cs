@@ -51,26 +51,22 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         if (Input.anyKey && !isLetter) {
-            StopCoroutine("readLetter");
+ 
             ChangeLetter(false);
             isLetter = true;
  
         }
     }
-    IEnumerator readLetter()
-    {
-        if (playerController != null) playerController.enabled = false;
-        yield return new WaitForSeconds(10f);
-        ChangeLetter(false);
-    }
+    
     private void ChangeLetter(bool b)
     {
         if (b)
         {
+            if (playerController != null) playerController.enabled = false;
             ShowInteraction.instance.changeInteract("Press any button to exit");
             ShowInteraction.instance.interact("letter", true);
             ShowInteraction.instance.dotonOrOFF(false);
-            StartCoroutine("readLetter");
+          
             isLetter = false;
         }
         else
