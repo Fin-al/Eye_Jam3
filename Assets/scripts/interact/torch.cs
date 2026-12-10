@@ -48,11 +48,11 @@ public class torch : MonoBehaviour
                             break;
                     }
                 case "candle1":
-                    {if (candles)
+                    {if (candles && grabbed)
                         {
                             ShowInteraction.instance.changeInteract("Press E to spread his love");
                             ShowInteraction.instance.interact("torch", true);
-                            if (Input.GetKeyDown(KeyCode.E) && grabbed  )
+                            if (Input.GetKeyDown(KeyCode.E) )
                             {
                                 candle1.SetActive(true);
 
@@ -61,10 +61,11 @@ public class torch : MonoBehaviour
                         break;
                     }
                 case "candle2":
-                    {if(candles){
+                    {if(candles && grabbed)
+                        {
                         ShowInteraction.instance.changeInteract("Press E to spread his love");
                         ShowInteraction.instance.interact("torch", true);
-                            if (Input.GetKeyDown(KeyCode.E) && grabbed)
+                            if (Input.GetKeyDown(KeyCode.E) )
                             {
                                 candle2.SetActive(true);
 
