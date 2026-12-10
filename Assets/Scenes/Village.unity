@@ -1483,14 +1483,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 4d587246beca2bc44914565b184c30bb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3685,14 +3685,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.03529412}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: ebf15f7a3cf8e3e498fd38914b0041fd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4219,8 +4219,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 600, y: 160}
+  m_AnchoredPosition: {x: 3.1, y: -5.8}
+  m_SizeDelta: {x: 500, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &413618731
 MonoBehaviour:
@@ -4242,7 +4242,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: ffffff
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
   m_sharedMaterial: {fileID: 3439114970417356516, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
@@ -4251,8 +4251,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4308,7 +4308,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 29.335144, y: 6.0088196, z: -26.305176, w: -10.921219}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -4731,7 +4731,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 46d603bace596064ba3cbcf7caf0997f, type: 2}
     - target: {fileID: -8679921383154817045, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -22.288292
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4739,7 +4739,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -29.910603
+      value: -8.4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4883,7 +4883,7 @@ Transform:
   m_GameObject: {fileID: 472125762}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.70710677, z: -0, w: 0.7071069}
-  m_LocalPosition: {x: -1.431, y: 4.09, z: -21.298}
+  m_LocalPosition: {x: -10.475, y: 9.593, z: -20.523}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7518,8 +7518,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -7575,7 +7575,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 25.024414, y: 13.765259, z: 14.517822, w: 14.774384}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -9194,6 +9194,15 @@ MonoBehaviour:
   letter: {fileID: 327866838}
   playerController: {fileID: 1036333023}
   torch: {fileID: 330585549}
+  day1Man: {fileID: 0}
+  day2man: {fileID: 0}
+  day3man: {fileID: 0}
+  dayWoman: {fileID: 0}
+  day2woman: {fileID: 0}
+  day3woman: {fileID: 0}
+  day1: {fileID: 0}
+  day2: {fileID: 0}
+  day3: {fileID: 0}
 --- !u!114 &860099712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15643,7 +15652,7 @@ Transform:
   m_GameObject: {fileID: 1011323691}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5000007, y: 0.49999946, z: 0.49999923, w: -0.5000007}
-  m_LocalPosition: {x: 4.514, y: 1.773, z: -13.553}
+  m_LocalPosition: {x: 3.09, y: 1.77, z: -14.86}
   m_LocalScale: {x: 25, y: 25, z: 25}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -30650,7 +30659,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2128276812
 RectTransform:
   m_ObjectHideFlags: 0

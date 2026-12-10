@@ -5,12 +5,18 @@ using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     public static int gameStatus;
+
     public playerSavedData playerSaving;
     public GameObject letter;
     public FPSController playerController;
     public torch torch;
     private bool isLetter;
     private int countfails;
+    [Header("Drag these in")]
+    public GameObject day1Man, day2man, day3man;
+    public GameObject dayWoman, day2woman, day3woman;
+    public GameObject day1, day2, day3;
+
     private void Awake()
     {
         

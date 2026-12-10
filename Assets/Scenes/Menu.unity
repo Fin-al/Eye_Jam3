@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: ONE WITH THE WICKER MAN
+  m_text: The Wicker man
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
   m_sharedMaterial: {fileID: 3439114970417356516, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
@@ -209,7 +209,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 17
   m_HorizontalAlignment: 16
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -1144,13 +1144,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 626034503}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.092296086, y: -0.7010574, z: -0.09229606, w: 0.70105743}
-  m_LocalPosition: {x: -31.148, y: 3.6, z: -6.134}
+  m_LocalRotation: {x: -0.17770743, y: -0.6844122, z: -0.17770743, w: 0.68441224}
+  m_LocalPosition: {x: -31.148, y: 3.5999994, z: -6.134}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: -15, y: -90, z: 0}
+  m_LocalEulerAnglesHint: {x: -29.111, y: -90, z: 0}
 --- !u!114 &626034507
 MonoBehaviour:
   m_ObjectHideFlags: 0
