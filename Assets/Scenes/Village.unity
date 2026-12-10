@@ -8383,6 +8383,7 @@ GameObject:
   - component: {fileID: 860099710}
   - component: {fileID: 860099711}
   - component: {fileID: 860099712}
+  - component: {fileID: 860099713}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -8468,6 +8469,19 @@ MonoBehaviour:
   torch: {fileID: 330585549}
   letterTask: {fileID: 1507397011}
   door: {fileID: 1472590185}
+--- !u!114 &860099713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 860099707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3c1841d03283a246b73df8e904a555e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeleteSave
+  save: {fileID: 860099710}
 --- !u!1 &868015058
 GameObject:
   m_ObjectHideFlags: 0
@@ -27354,7 +27368,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
