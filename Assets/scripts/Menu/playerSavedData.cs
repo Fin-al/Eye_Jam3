@@ -11,6 +11,7 @@ public class playerSavedData : MonoBehaviour
     public Transform playerTransform;
     public Transform mainCam;
     public Transform ogPosforCamera;
+    public GameManager manager;
  
     public int gameStatus;
   
@@ -37,7 +38,7 @@ public class playerSavedData : MonoBehaviour
         playData.cameraPos = new float[] { 0f, 0.626f, 0f };
         playData.cameraRot = new float[] { ogPosforCamera.rotation.x, ogPosforCamera.rotation.y, ogPosforCamera.rotation.z };
         playData.gameStatus = GameManager.gameStatus;
- 
+        playData.countFails = manager.count ;
         
         string json = JsonUtility.ToJson(playData);
         string path = Path.Combine(Application.persistentDataPath, "playerData.json");
@@ -55,8 +56,8 @@ public class playerSavedData : MonoBehaviour
             playerTransform.position = new Vector3(loadData.position[0], loadData.position[1], loadData.position[2]);
             Vector3 loadedPosition = new Vector3(loadData.position[0], loadData.position[1], loadData.position[2]);
 
-             
 
+            manager.count = loadData.countFails;
             mainCam.position = new Vector3(loadData.cameraPos[0], loadData.cameraPos[1], loadData.cameraPos[2]);
             Vector3 loadedCameraPos = new(loadData.cameraPos[0], loadData.cameraPos[1], loadData.cameraPos[2]);
 

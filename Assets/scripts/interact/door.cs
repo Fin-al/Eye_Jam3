@@ -14,6 +14,7 @@ public class door : InherInteract
     public Canvas terminalCanvas;
     public letterTask letterTask;
     public taskManager taskManager;
+    public GameManager gameManager;
     public bed bed;
 
     // public GameObject doors;
@@ -137,7 +138,7 @@ public class door : InherInteract
                     {
                         pages = day1p; letterp = false;
                     }
-                    else{ pages = day1f; letterp = false; }
+                    else{ pages = day1f; letterp = false; gameManager.count = gameManager.count +1 ; }
                   
                     break;
                 }

@@ -8,7 +8,9 @@ public class GameManager : MonoBehaviour
     public playerSavedData playerSaving;
     public GameObject letter;
     public FPSController playerController;
+    public torch torch;
     private bool isLetter;
+    private int countfails;
     private void Awake()
     {
         
@@ -25,16 +27,14 @@ public class GameManager : MonoBehaviour
         else if (gameStatus == 2)
         {
             isLetter = true;
-          
+            torch.litCandles(true);
             letter.SetActive(false);
         }
         else if (gameStatus == 3)
         {
+            torch.litCandles(true);
             isLetter = true;
-            if (playerSaving.check())
-            {
-                playerSaving.load();
-            }
+           
         }
         else if (gameStatus == 0)
         {
@@ -42,7 +42,7 @@ public class GameManager : MonoBehaviour
             ChangeLetter(true);
             playerSaving.SaveGame();
         }
-        Debug.Log(gameStatus);
+        Debug.Log(gameStatus + " "+ countfails);
     }
 
     // Update is called once per frame
@@ -79,6 +79,13 @@ public class GameManager : MonoBehaviour
     }
     public void changeStatus()
     {
+        Debug.Log(gameStatus + " " + countfails);
         gameStatus++;
+       
+    }
+    public int count
+    {
+        get { return countfails; }
+        set { countfails = value; }
     }
 }
