@@ -16,6 +16,7 @@ public class GameManager : MonoBehaviour
     }
     private void Start()
     {
+        playerSaving.load();
         if (gameStatus == 1)
         {
             ChangeLetter(true);
@@ -24,11 +25,8 @@ public class GameManager : MonoBehaviour
         else if (gameStatus == 2)
         {
             isLetter = true;
-
-            if (playerSaving.check())
-            {
-                playerSaving.load();
-            }
+          
+            letter.SetActive(false);
         }
         else if (gameStatus == 3)
         {
@@ -78,5 +76,9 @@ public class GameManager : MonoBehaviour
             Debug.Log("bye LETTER");
             if (playerController != null) playerController.enabled = true;
         }
+    }
+    public void changeStatus()
+    {
+        gameStatus++;
     }
 }

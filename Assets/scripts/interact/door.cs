@@ -13,6 +13,8 @@ public class door : InherInteract
     private Animator animator; public TMP_Text terminalText;
     public Canvas terminalCanvas;
     public letterTask letterTask;
+    public taskManager taskManager;
+    public bed bed;
 
     // public GameObject doors;
 
@@ -22,7 +24,7 @@ public class door : InherInteract
 
    
     [TextArea(3, 10)]
-    public string[] pages;
+    public string[] pages,day1,day1f,day1p;
     //public List<(string key,int value)> terminalChoice = new List<(string,int)>();// TENO THIS IS THE PAGES
 
     private float charsPerSecond = 17f;
@@ -30,11 +32,14 @@ public class door : InherInteract
     private bool isTyping;
     private int currentPage;
     private bool leverdown = false;
+    private bool letterp;
+    
     private void Awake()
     {
         animator = GetComponent<Animator>();
         isSomeoneOutside = true;
         isOpen = false;
+        letterp = false;
     }
     void Start()
     {
@@ -53,6 +58,7 @@ public class door : InherInteract
             else ShowInteraction.instance.interact(str, false);
             if (Input.GetKeyDown(KeyCode.E) && !interacting)
             {
+                changePage();
                 ShowInteraction.instance.interact(str, false);
                 LookAtObj();
                 currentPage = 0;
@@ -70,7 +76,10 @@ public class door : InherInteract
                 animator.SetTrigger("DoorClose");
                 MovingAway();
                 isSomeoneOutside = false;
-                letterTask.popLetter();
+                if(letterp){
+                    letterTask.popLetter();
+                }
+                else { bed.changeDay(); }
             }
 
         }
@@ -108,7 +117,54 @@ public class door : InherInteract
 
 
     }
+    public void pageZero()
+    {
+        currentPage = 0;
+    }
+    public void changePage()
+    {
+         
+        switch (GameManager.gameStatus)
+        {
+            case 1:
+                {
+                    if (taskManager.bothEmpty())
+                    {
+                        pages = day1;
+                        letterp = true;
+                    }
+                    else if (taskManager.checkClothesAndMasks())
+                    {
+                        pages = day1p; letterp = false;
+                    }
+                    else{ pages = day1f; letterp = false; }
+                  
+                    break;
+                }
+            case 2:
+                {
 
+                    break;
+                }
+            case 3:
+                {
+
+                    break;
+                }
+            case 4:
+                {
+
+                    break;
+                }
+            default:
+                {
+                    
+                    break;
+
+                }
+        }
+       
+    }
 
 
     IEnumerator TypeText(string text)
@@ -129,7 +185,7 @@ public class door : InherInteract
       
             
             currentPage++;
-            Debug.Log(currentPage);
+            
             text = pages[currentPage];
         }
     }

@@ -10,6 +10,7 @@ public class letterTask : MonoBehaviour
     private bool isLetter;
     public closet closet;
     public torch torch;
+    public taskManager taskManager;
     void Start()
     {
         isLetter = false;
@@ -39,6 +40,7 @@ public class letterTask : MonoBehaviour
         isLetter = true;
         closet.changeLetterBool(true);
         torch.forCandles(true);
+        taskManager.changeTaskbool(true);
         switch (GameManager.gameStatus)
         {
             case 1:
@@ -64,6 +66,7 @@ public class letterTask : MonoBehaviour
                 default:
                 {
                     ShowInteraction.instance.changeInteract("Press E to Interact");
+                    Debug.Log("ress 34");
                     taskParent.SetActive(false);
                     ShowInteraction.instance.interact("task", false);
                     ShowInteraction.instance.dotonOrOFF(true);

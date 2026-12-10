@@ -11,6 +11,7 @@ public class clothes : MonoBehaviour
     public GameObject canvas;
     public TMP_Text text;
     public string str1, str2, str3;
+    public taskManager taskManager;
     //public GameObject label;
     private void Awake()
     {
@@ -51,15 +52,20 @@ public class clothes : MonoBehaviour
                     Actions.Enqueue(gameObject);
 
                 }
+                taskManager.getShirt(Actions.Peek().name);
             }
              
         }
         else
         {
-            canvas.SetActive(false);
-
+            
         }
+        
 
+    }
+    private void OnMouseExit()
+    {
+        canvas.SetActive(false);
     }
     private void checkID()
     {
@@ -83,8 +89,5 @@ public class clothes : MonoBehaviour
             default: { break; }
         }
     }
-    public string peeking()
-    {
-        return Actions.Peek().name;
-    }
+     
 }

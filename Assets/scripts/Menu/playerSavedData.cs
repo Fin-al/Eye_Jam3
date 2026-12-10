@@ -34,7 +34,7 @@ public class playerSavedData : MonoBehaviour
         Debug.Log("GAME IS SAVING");
         PlayData playData = new PlayData();
         playData.position = new float[] { playerTransform.position.x, playerTransform.position.y, playerTransform.position.z };
-        playData.cameraPos = new float[] { 0f, 0f, 0f };
+        playData.cameraPos = new float[] { 0f, 0.626f, 0f };
         playData.cameraRot = new float[] { ogPosforCamera.rotation.x, ogPosforCamera.rotation.y, ogPosforCamera.rotation.z };
         playData.gameStatus = GameManager.gameStatus;
  

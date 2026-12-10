@@ -10,7 +10,7 @@ public class masks : MonoBehaviour
     public static Queue<GameObject> Actions2 = new Queue<GameObject>();
     public GameObject canvas;
     public TMP_Text text;
-    public string str1, str2, str3;
+    public string str1, str2, str3; public taskManager taskManager;
     //public GameObject label;
     private void Awake()
     {
@@ -51,15 +51,21 @@ public class masks : MonoBehaviour
                     Actions2.Enqueue(gameObject);
 
                 }
+                taskManager.getmask(Actions2.Peek().name);
             }
 
         }
         else
         {
-            canvas.SetActive(false);
+           
+ 
 
         }
 
+    }
+    private void OnMouseExit()
+    {
+        canvas.SetActive(false);
     }
     private void checkID()
     {
@@ -83,8 +89,5 @@ public class masks : MonoBehaviour
             default: { break; }
         }
     }
-    public string peeking()
-    {
-        return Actions2.Peek().name;
-    }
+     
 }

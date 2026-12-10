@@ -10,7 +10,7 @@ public class FPSController : MonoBehaviour
     public PlayerObject player;
     public Camera playerCamera;
 
-    //public StepsALL Steps;
+    public StepsALL Steps;
 
     bool isRunning = false;
 
@@ -108,12 +108,12 @@ public class FPSController : MonoBehaviour
         {
             if (player.StepCoolDowntime - player.TimeSinceStep < 0.2d)
             {
-               // Steps.PlayFootSteps();
+               Steps.PlayFootSteps();
                 player.TimeSinceStep = 0;
             }
             else if (isRunning && player.StepCoolDowntime - player.TimeSinceStep < 0.5d)
             {
-               // Steps.PlayFootSteps();
+               
                 player.TimeSinceStep = 0;
 
             }

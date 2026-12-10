@@ -42,6 +42,7 @@ public class closet : InherInteract
             else if (Input.GetKeyDown(KeyCode.Q) && interacting)
             {
                 interacting = false;
+               
                 ShowInteraction.instance.changeInteract("Press E to Interact");
                 animator.ResetTrigger("ClosetOpen");
                 animator.SetTrigger("ClosetClose");

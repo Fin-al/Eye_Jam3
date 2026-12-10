@@ -4,7 +4,7 @@ using UnityEngine.Rendering;
 public class torch : MonoBehaviour
 {
     public GameObject torchOnwall, torchhand,candle1,candle2;
-    private bool grabbed,candles;
+    private bool grabbed,candles,c1,c2;
     
     void Start()
     {
@@ -23,11 +23,11 @@ public class torch : MonoBehaviour
             {
                 case "torchOnWall":
                     {if(!grabbed){
-                        ShowInteraction.instance.changeInteract("Press E to grab torch");
-                        ShowInteraction.instance.interact("torch", true);
+                            ShowInteraction.instance.changeInteract("Press E to Interact");
+                            ShowInteraction.instance.interact("torch", true);
                             if (Input.GetKeyDown(KeyCode.E))
                             {
-
+                                 
                                 torchOnwall.SetActive(false);
                                 torchhand.SetActive(true);
                                 grabbed = true;
@@ -37,10 +37,11 @@ public class torch : MonoBehaviour
                     }
                 case "torchholder":
                     { if(grabbed){
-                        ShowInteraction.instance.changeInteract("Press E to hang torch");
-                        ShowInteraction.instance.interact("torch", true);
+                            ShowInteraction.instance.changeInteract("Press E to Interact");
+                            ShowInteraction.instance.interact("torch", true);
                             if (Input.GetKeyDown(KeyCode.E)  )
                             {
+                                
                                 torchBack();
                                 grabbed = false;
                             }
@@ -50,12 +51,14 @@ public class torch : MonoBehaviour
                 case "candle1":
                     {if (candles && grabbed)
                         {
-                            ShowInteraction.instance.changeInteract("Press E to spread his love");
+
+                            ShowInteraction.instance.changeInteract("Press E to Interact");
                             ShowInteraction.instance.interact("torch", true);
                             if (Input.GetKeyDown(KeyCode.E) )
                             {
+                                 
                                 candle1.SetActive(true);
-
+                                c1 = true;
                             }
                         }
                         break;
@@ -63,12 +66,13 @@ public class torch : MonoBehaviour
                 case "candle2":
                     {if(candles && grabbed)
                         {
-                        ShowInteraction.instance.changeInteract("Press E to spread his love");
-                        ShowInteraction.instance.interact("torch", true);
+                            ShowInteraction.instance.changeInteract("Press E to Interact");
+                            ShowInteraction.instance.interact("torch", true);
                             if (Input.GetKeyDown(KeyCode.E) )
                             {
+                                 
                                 candle2.SetActive(true);
-
+                                c2 = true;
                             }
                         }
                         
@@ -76,7 +80,7 @@ public class torch : MonoBehaviour
                     }
                 default:
                     {
-                        ShowInteraction.instance.changeInteract("Press E to Interact");
+                        
                         ShowInteraction.instance.interact("torch", false);
                         break;
                     }
@@ -100,5 +104,11 @@ public class torch : MonoBehaviour
     {
         candle1.SetActive(b);
         candle2.SetActive(b);
+        c1 = b;
+        c2 = b;
+    }
+    public bool areAllLit()
+    {
+        return c1 && c2;
     }
 }
