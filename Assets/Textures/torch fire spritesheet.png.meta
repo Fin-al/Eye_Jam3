@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,12 +69,12 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 3
+    textureCompression: 1
     compressionQuality: 50
-    crunchedCompression: 1
+    crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
     ignorePlatformSupport: 0
@@ -100,10 +100,10 @@ TextureImporter:
       name: torch fire spritesheet_0
       rect:
         serializedVersion: 2
-        x: 785
-        y: 5461
-        width: 364
-        height: 927
+        x: 783
+        y: 5460
+        width: 367
+        height: 930
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -112,8 +112,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8c5f7d543f3788747b0101534aaa2d71
-      internalID: -856018004
+      spriteID: e51a2ff3915600d439b5ad0c51368d75
+      internalID: -1862874795
       vertices: []
       indices: 
       edges: []
@@ -122,10 +122,10 @@ TextureImporter:
       name: torch fire spritesheet_1
       rect:
         serializedVersion: 2
-        x: 2703
-        y: 5455
-        width: 354
-        height: 955
+        x: 2701
+        y: 5453
+        width: 358
+        height: 959
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,8 +134,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4a3394f8dd0ca4a44a995e5de8f6c699
-      internalID: 2050998163
+      spriteID: 79e83e6d771044e4e8257d784946bfbd
+      internalID: 1793518894
       vertices: []
       indices: 
       edges: []
@@ -144,10 +144,10 @@ TextureImporter:
       name: torch fire spritesheet_2
       rect:
         serializedVersion: 2
-        x: 4614
-        y: 5452
-        width: 367
-        height: 958
+        x: 4613
+        y: 5450
+        width: 370
+        height: 962
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,8 +156,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ae0536a840ec88142a7cb3ea400336e4
-      internalID: -18963048
+      spriteID: 26d7934362afdf84f92424abd2ed8c76
+      internalID: -1986496326
       vertices: []
       indices: 
       edges: []
@@ -166,10 +166,10 @@ TextureImporter:
       name: torch fire spritesheet_3
       rect:
         serializedVersion: 2
-        x: 775
-        y: 4379
-        width: 368
-        height: 918
+        x: 774
+        y: 4378
+        width: 370
+        height: 920
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -178,8 +178,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 60bd2b39c37d46a4eb09f04d8d1663e0
-      internalID: 1585883964
+      spriteID: 4ab24d3c5e7317b43adee07a27079ddc
+      internalID: 818887988
       vertices: []
       indices: 
       edges: []
@@ -188,10 +188,10 @@ TextureImporter:
       name: torch fire spritesheet_4
       rect:
         serializedVersion: 2
-        x: 2703
-        y: 4398
-        width: 361
-        height: 908
+        x: 2701
+        y: 4396
+        width: 364
+        height: 912
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -200,8 +200,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 895e08df13c85fc4d9dbee4f6e1fc408
-      internalID: 1105218862
+      spriteID: 83e6932244d0da94da0e7c64b70a0e91
+      internalID: -1114625354
       vertices: []
       indices: 
       edges: []
@@ -210,10 +210,10 @@ TextureImporter:
       name: torch fire spritesheet_5
       rect:
         serializedVersion: 2
-        x: 4621
-        y: 4382
-        width: 360
-        height: 946
+        x: 4620
+        y: 4381
+        width: 363
+        height: 949
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -222,8 +222,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f0647169bd46b07468d833cb1d055a8b
-      internalID: -1611841033
+      spriteID: a7eea6bb3d865bb43b34e8616fc0fcaf
+      internalID: 1731708208
       vertices: []
       indices: 
       edges: []
@@ -232,10 +232,10 @@ TextureImporter:
       name: torch fire spritesheet_6
       rect:
         serializedVersion: 2
-        x: 788
-        y: 3294
-        width: 348
-        height: 955
+        x: 786
+        y: 3292
+        width: 352
+        height: 959
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -244,8 +244,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8edfcb0932720dc44a061a98c1c918d8
-      internalID: 1978354131
+      spriteID: ba13f3861aa813a4da78e7b9d0365455
+      internalID: 84443218
       vertices: []
       indices: 
       edges: []
@@ -254,10 +254,10 @@ TextureImporter:
       name: torch fire spritesheet_7
       rect:
         serializedVersion: 2
-        x: 2693
-        y: 3294
-        width: 374
-        height: 955
+        x: 2692
+        y: 3292
+        width: 376
+        height: 959
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -266,8 +266,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 04266e070d1c51a4d860b4ef509dc379
-      internalID: 377874108
+      spriteID: 4c9dda36cfd7b4e4aaa156ecfed5ee55
+      internalID: -943745483
       vertices: []
       indices: 
       edges: []
@@ -276,10 +276,10 @@ TextureImporter:
       name: torch fire spritesheet_8
       rect:
         serializedVersion: 2
-        x: 4630
-        y: 3303
-        width: 351
-        height: 915
+        x: 4629
+        y: 3302
+        width: 354
+        height: 917
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -288,8 +288,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 960bc7a7922bc34479fcf2d25b42d890
-      internalID: -1298020694
+      spriteID: 577044bdd8d0f1b458e59376246efead
+      internalID: -1788020617
       vertices: []
       indices: 
       edges: []
@@ -298,9 +298,75 @@ TextureImporter:
       name: torch fire spritesheet_9
       rect:
         serializedVersion: 2
-        x: 779
-        y: 2234
-        width: 364
+        x: 777
+        y: 2232
+        width: 367
+        height: 930
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57c9c4e29402204585fd2d46e2d4675
+      internalID: -715301682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torch fire spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 2220
+        width: 370
+        height: 942
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a87320780f75cd9419d67e9ef8cf336b
+      internalID: -2127661296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torch fire spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 4616
+        y: 2210
+        width: 361
+        height: 962
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 484c7e29b7a05e546acbf70e95bba89e
+      internalID: -852555336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torch fire spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1131
+        width: 367
         height: 927
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -310,74 +376,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 80a2bda95cc80574ab240cef469bd85a
-      internalID: -1865542221
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: torch fire spritesheet_10
-      rect:
-        serializedVersion: 2
-        x: 2700
-        y: 2221
-        width: 367
-        height: 940
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b64c14586fae07440b4fd45b2484f980
-      internalID: -1972608461
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: torch fire spritesheet_11
-      rect:
-        serializedVersion: 2
-        x: 4617
-        y: 2212
-        width: 358
-        height: 958
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8afbab16e3a7f6f40ab28b3ab66d1062
-      internalID: -1776768147
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: torch fire spritesheet_12
-      rect:
-        serializedVersion: 2
-        x: 772
-        y: 1133
-        width: 364
-        height: 924
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 25b8762c05c793949b4061aec5154efe
-      internalID: -1289179181
+      spriteID: 9397735564d540643a62ca9055d53b6a
+      internalID: -1712960319
       vertices: []
       indices: 
       edges: []
@@ -386,31 +386,9 @@ TextureImporter:
       name: torch fire spritesheet_13
       rect:
         serializedVersion: 2
-        x: 2696
-        y: 1152
-        width: 364
-        height: 908
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: de7a05630df217747a63f6dac52d4927
-      internalID: 2084161126
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: torch fire spritesheet_14
-      rect:
-        serializedVersion: 2
-        x: 4614
-        y: 1155
-        width: 371
+        x: 2695
+        y: 1150
+        width: 367
         height: 911
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -420,20 +398,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 78c33e3136b30c847bba8f9e46413dfe
-      internalID: -888267961
+      spriteID: 77aad99d80a877b4eb08f4f9a20f0ef4
+      internalID: 1198161007
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: torch fire spritesheet_15
+      name: torch fire spritesheet_14
       rect:
         serializedVersion: 2
-        x: 788
-        y: 60
-        width: 361
-        height: 934
+        x: 4613
+        y: 1153
+        width: 373
+        height: 915
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -442,8 +420,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 209c9285334147a4482cfcee0e35d90a
-      internalID: 2050763965
+      spriteID: ee2980d9ba61cb9469c745981da263f8
+      internalID: 1040289042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torch fire spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 59
+        width: 364
+        height: 936
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe0402221bc5524eaacd1415c40ee33
+      internalID: 2008844993
       vertices: []
       indices: 
       edges: []
@@ -452,7 +452,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 4bc3b44d865f29a498bd1891545e5213
+    spriteID: c0f603f5be9ad33469838c5b6a1fbea4
     internalID: 0
     vertices: []
     indices: 
@@ -464,22 +464,22 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      torch fire spritesheet_0: -856018004
-      torch fire spritesheet_1: 2050998163
-      torch fire spritesheet_10: -1972608461
-      torch fire spritesheet_11: -1776768147
-      torch fire spritesheet_12: -1289179181
-      torch fire spritesheet_13: 2084161126
-      torch fire spritesheet_14: -888267961
-      torch fire spritesheet_15: 2050763965
-      torch fire spritesheet_2: -18963048
-      torch fire spritesheet_3: 1585883964
-      torch fire spritesheet_4: 1105218862
-      torch fire spritesheet_5: -1611841033
-      torch fire spritesheet_6: 1978354131
-      torch fire spritesheet_7: 377874108
-      torch fire spritesheet_8: -1298020694
-      torch fire spritesheet_9: -1865542221
+      torch fire spritesheet_0: -1862874795
+      torch fire spritesheet_1: 1793518894
+      torch fire spritesheet_10: -2127661296
+      torch fire spritesheet_11: -852555336
+      torch fire spritesheet_12: -1712960319
+      torch fire spritesheet_13: 1198161007
+      torch fire spritesheet_14: 1040289042
+      torch fire spritesheet_15: 2008844993
+      torch fire spritesheet_2: -1986496326
+      torch fire spritesheet_3: 818887988
+      torch fire spritesheet_4: -1114625354
+      torch fire spritesheet_5: 1731708208
+      torch fire spritesheet_6: 84443218
+      torch fire spritesheet_7: -943745483
+      torch fire spritesheet_8: -1788020617
+      torch fire spritesheet_9: -715301682
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
