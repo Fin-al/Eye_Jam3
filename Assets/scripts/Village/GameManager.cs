@@ -5,36 +5,43 @@ using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     public static int gameStatus;
-
+    
+    public bool isPaused = false; public GameObject pauseMenuUI,text,buttons;
     public playerSavedData playerSaving;
     public GameObject letter;
     public FPSController playerController;
     public torch torch;
+    public door door;
     private bool isLetter;
     private int countfails;
     [Header("Drag these in")]
     public GameObject day1Man, day2man, day3man;
     public GameObject dayWoman, day2woman, day3woman;
-    public GameObject day1, day2, day3;
+    public GameObject   day2, day3;
 
     private void Awake()
     {
-        
 
+        buttons.SetActive(false);
     }
     private void Start()
     {
-        playerSaving.load();
+        if (!playerSaving.check())
+        {
+            gameStatus = 0;
+        }
         if (gameStatus == 1)
         {
-            ChangeLetter(true);
-
+            ChangeLetter(true); day1Man.SetActive(true);
+            dayWoman.SetActive(true);
         }
         else if (gameStatus == 2)
         {
             isLetter = true;
             torch.litCandles(true);
-            letter.SetActive(false);
+            letter.SetActive(false); day2man.SetActive(true);
+            day2woman.SetActive(true);
+            day2.SetActive(true);
         }
         else if (gameStatus == 3)
         {
@@ -46,7 +53,8 @@ public class GameManager : MonoBehaviour
         {
             gameStatus = 1;
             ChangeLetter(true);
-            playerSaving.SaveGame();
+            playerSaving.SaveGame(); dayWoman.SetActive(true);
+            day1Man.SetActive(true);
         }
         Debug.Log(gameStatus + " "+ countfails);
     }
@@ -59,6 +67,11 @@ public class GameManager : MonoBehaviour
             ChangeLetter(false);
             isLetter = true;
  
+        }
+        if (Input.GetKeyDown(KeyCode.Escape)  )
+        {
+            if (isPaused) ResumeGame();
+            else PauseGame();
         }
     }
     
@@ -93,5 +106,38 @@ public class GameManager : MonoBehaviour
     {
         get { return countfails; }
         set { countfails = value; }
+    }
+    public void PauseGame()
+    {
+         
+        pauseMenuUI.SetActive(true);   // show pause menu
+        if (door.changeMan) { text.SetActive(false); }else { text.SetActive(true); }
+        buttons.SetActive(true);
+        Time.timeScale = 0f;           // freeze game
+        isPaused = true;
+        Cursor.lockState = CursorLockMode.None; // unlock mouse
+        Cursor.visible = true;
+        AudioListener.volume = 0f;
+        playerController.GetComponent<FPSController>().enabled = false;
+         
+
+    }
+    public void ResumeGame()
+    {
+        pauseMenuUI.SetActive(false); if (door.changeMan) { text.SetActive(true); } else { text.SetActive(false); }
+        buttons.SetActive(false);
+        Time.timeScale = 1f;           // unfreeze game
+        isPaused = false;
+        Cursor.lockState = CursorLockMode.Locked; // lock mouse back
+        Cursor.visible = false;
+        AudioListener.volume = 1f;
+        playerController.GetComponent<FPSController>().enabled = true;
+        
+    }
+    public void QuitToMenu()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(0);
+
     }
 }

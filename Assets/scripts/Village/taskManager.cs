@@ -5,6 +5,8 @@ public class taskManager : MonoBehaviour
   
     public torch torch;
     public letterTask letterTask;
+    public chalk chalk;
+     
     public door door;
     private bool task;
     private string c;
@@ -18,12 +20,17 @@ public class taskManager : MonoBehaviour
     void Update()
     {
 
-        if (!string.IsNullOrWhiteSpace(c) && !string.IsNullOrWhiteSpace(m) && task && torch.areAllLit())
+        if (!string.IsNullOrWhiteSpace(c) && !string.IsNullOrWhiteSpace(m) && task && torch.areAllLit()&& GameManager.gameStatus==1)
         {
             checkClothesAndMasks();
             task = false;
         }
-       
+        else if (!string.IsNullOrWhiteSpace(c) && !string.IsNullOrWhiteSpace(m) && task && chalk.getID() !=0 && GameManager.gameStatus == 2)
+        {
+            checkClothesAndMasks();
+            task = false;
+        }
+
     }
     public bool checkClothesAndMasks()
     {
@@ -40,7 +47,10 @@ public class taskManager : MonoBehaviour
                 }
             case 2:
                 {
-
+                    if (c.Equals("Robes") && m.Equals("stick"))
+                    {
+                        t = true;
+                    }
                     break;
                 }
             case 3:
@@ -61,12 +71,26 @@ public class taskManager : MonoBehaviour
                 }
         }
          
-        if (torch.areAllLit()){
+        if (torch.areAllLit()&& GameManager.gameStatus == 1)
+        {
             door.pageZero();
             door.changeMan = true;  
             return t;
-            
-        } return false;
+
+        }
+ 
+         if (chalk.getID() == 2)
+        {
+            door.pageZero();
+            door.changeMan = true;
+            return t;
+        }
+        else 
+        {
+            door.pageZero();
+            door.changeMan = true; 
+        }
+        return false;
     }
     public void getmask(string s)
     {
@@ -90,4 +114,5 @@ public class taskManager : MonoBehaviour
     {
         task = b;
     }
+    
 }

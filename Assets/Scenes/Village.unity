@@ -498,13 +498,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 42172507}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -37.9042, y: 1.4486, z: 5.11988}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -32.534203, y: 1.4486101, z: -5.88012}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 472125763}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1881732810}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &47797510
 GameObject:
@@ -824,7 +824,7 @@ GameObject:
   - component: {fileID: 69065960}
   - component: {fileID: 69065959}
   m_Layer: 0
-  m_Name: stone.wall (42)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1046,7 +1046,7 @@ GameObject:
   - component: {fileID: 85938871}
   - component: {fileID: 85938870}
   m_Layer: 0
-  m_Name: stone.wall (5)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1159,7 +1159,7 @@ GameObject:
   - component: {fileID: 86788220}
   - component: {fileID: 86788219}
   m_Layer: 0
-  m_Name: stone.wall (26)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2295,7 +2295,7 @@ GameObject:
   - component: {fileID: 155617424}
   - component: {fileID: 155617423}
   m_Layer: 0
-  m_Name: stone.wall (27)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2395,6 +2395,96 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 155617421}
   m_Mesh: {fileID: 8927679865001082402, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &167101536
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 167101537}
+  - component: {fileID: 167101541}
+  - component: {fileID: 167101540}
+  m_Layer: 0
+  m_Name: cross
+  m_TagString: Wood
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &167101537
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 167101536}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: -0.00000035762784}
+  m_LocalPosition: {x: -0.139, y: -0.111, z: 0.299}
+  m_LocalScale: {x: 30, y: 30, z: 30}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 330585546}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!23 &167101540
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 167101536}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 46d603bace596064ba3cbcf7caf0997f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &167101541
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 167101536}
+  m_Mesh: {fileID: 308003266572739335, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!1 &186959773
 GameObject:
   m_ObjectHideFlags: 0
@@ -2817,7 +2907,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: a2170b340a511e249b4e07b406464b47, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2862,7 +2952,7 @@ GameObject:
   - component: {fileID: 293215243}
   - component: {fileID: 293215242}
   m_Layer: 0
-  m_Name: stone.wall (2)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2962,6 +3052,96 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 293215240}
   m_Mesh: {fileID: 9002517487324324762, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &294069970
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 294069971}
+  - component: {fileID: 294069973}
+  - component: {fileID: 294069972}
+  m_Layer: 0
+  m_Name: sun
+  m_TagString: Wood
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &294069971
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294069970}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: -0.00000035762784}
+  m_LocalPosition: {x: -0.13899994, y: -0.111, z: 0.2989998}
+  m_LocalScale: {x: 30, y: 30, z: 30}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 330585546}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!23 &294069972
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294069970}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 46d603bace596064ba3cbcf7caf0997f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &294069973
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294069970}
+  m_Mesh: {fileID: 5526304336112455366, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!1 &303758299
 GameObject:
   m_ObjectHideFlags: 0
@@ -2975,7 +3155,7 @@ GameObject:
   - component: {fileID: 303758302}
   - component: {fileID: 303758301}
   m_Layer: 0
-  m_Name: stone.wall (17)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3193,6 +3373,7 @@ GameObject:
   - component: {fileID: 330585548}
   - component: {fileID: 330585549}
   - component: {fileID: 330585550}
+  - component: {fileID: 330585551}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -3272,6 +3453,10 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 167101537}
+  - {fileID: 1407791067}
+  - {fileID: 1448517451}
+  - {fileID: 294069971}
   - {fileID: 913697849}
   - {fileID: 123853686}
   m_Father: {fileID: 1036333028}
@@ -3367,6 +3552,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::bed
   gameManager: {fileID: 860099711}
   playerSaving: {fileID: 860099710}
+--- !u!114 &330585551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 137ea5e79b8346d4db0e430c7f2a1bde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::chalk
+  sprayPrefab: {fileID: 2581608023278124791, guid: 9e7b2cb17b12981439c83c14f7997202, type: 3}
+  cross: {fileID: 2100000, guid: 5bed6d2206902f947adc993fa61c318c, type: 2}
+  moon: {fileID: 2100000, guid: ce0b52cef8d5b7d43bfdd4ec8302cb8a, type: 2}
+  sun: {fileID: 2100000, guid: a5cc404fd374d4e4388bee9b6662ec85, type: 2}
+  ladder: {fileID: 2100000, guid: d0ac13223fc8a394ca75fcf65d4e091d, type: 2}
+  mat: {fileID: 0}
 --- !u!1 &334124809
 GameObject:
   m_ObjectHideFlags: 0
@@ -3380,7 +3583,7 @@ GameObject:
   - component: {fileID: 334124812}
   - component: {fileID: 334124811}
   m_Layer: 0
-  m_Name: stone.wall.001
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3495,7 +3698,7 @@ GameObject:
   - component: {fileID: 338549370}
   - component: {fileID: 338549369}
   m_Layer: 0
-  m_Name: stone.wall (8)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3611,7 +3814,7 @@ GameObject:
   - component: {fileID: 368277150}
   - component: {fileID: 368277149}
   m_Layer: 0
-  m_Name: stone.wall (3)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3800,7 +4003,7 @@ GameObject:
   - component: {fileID: 382423254}
   - component: {fileID: 382423253}
   m_Layer: 0
-  m_Name: stone.wall (12)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4813,7 +5016,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &472125763
 Transform:
   m_ObjectHideFlags: 0
@@ -4901,7 +5104,7 @@ GameObject:
   - component: {fileID: 484042700}
   - component: {fileID: 484042699}
   m_Layer: 0
-  m_Name: stone.wall (10)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5227,6 +5430,97 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 507594055}
   m_Mesh: {fileID: 1292782245185216613, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &521915334
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 521915335}
+  - component: {fileID: 521915336}
+  m_Layer: 0
+  m_Name: day1woman
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &521915335
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 521915334}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 3.25, y: 1.21, z: -4.52}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 543789399}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &521915336
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 521915334}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 03872700eda64984197734896281740b, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 7.3099995, y: 8.922179}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &524864345
 GameObject:
   m_ObjectHideFlags: 0
@@ -5240,7 +5534,7 @@ GameObject:
   - component: {fileID: 524864348}
   - component: {fileID: 524864347}
   m_Layer: 0
-  m_Name: stone.wall (39)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5709,6 +6003,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1864960951}
+  - {fileID: 521915335}
   m_Father: {fileID: 1759075481}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &547697053
@@ -5855,7 +6150,7 @@ GameObject:
   - component: {fileID: 575100603}
   - component: {fileID: 575100602}
   m_Layer: 0
-  m_Name: stone.wall (32)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6099,7 +6394,7 @@ GameObject:
   - component: {fileID: 582910774}
   - component: {fileID: 582910773}
   m_Layer: 0
-  m_Name: stone.wall (22)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6330,8 +6625,6 @@ MonoBehaviour:
   canvas: {fileID: 2128276811}
   text: {fileID: 640526744}
   str1: ': Reki'
-  str2: ': Stick'
-  str3: ': trunk'
   taskManager: {fileID: 860099712}
 --- !u!1 &591110823
 GameObject:
@@ -6472,7 +6765,7 @@ GameObject:
   - component: {fileID: 600377214}
   - component: {fileID: 600377213}
   m_Layer: 0
-  m_Name: stone.wall (44)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7009,7 +7302,7 @@ GameObject:
   - component: {fileID: 620420651}
   - component: {fileID: 620420650}
   m_Layer: 0
-  m_Name: stone.wall (43)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7787,7 +8080,7 @@ GameObject:
   - component: {fileID: 659749208}
   - component: {fileID: 659749207}
   m_Layer: 0
-  m_Name: stone.wall (20)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8042,8 +8335,10 @@ GameObject:
   - component: {fileID: 710373267}
   - component: {fileID: 710373269}
   - component: {fileID: 710373268}
+  - component: {fileID: 710373270}
+  - component: {fileID: 710373271}
   m_Layer: 0
-  m_Name: table (3)
+  m_Name: moon
   m_TagString: Wood
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8057,13 +8352,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 710373266}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5000008, y: -0.49999925, z: -0.49999928, w: 0.5000007}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: -4.287, y: 2.3603, z: -9.305}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 969687146}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
+  m_Father: {fileID: 958098228}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!23 &710373268
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8121,6 +8416,47 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 710373266}
   m_Mesh: {fileID: 8100363534820683418, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!114 &710373270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 710373266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cde45532fee00a1448dbb814d26c6c22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::cards
+  ID: 3
+  table: {fileID: 1482395097}
+  canvas: {fileID: 2128276811}
+  cardOnHand: {fileID: 1448517450}
+  text: {fileID: 640526744}
+  str1: 'The Moon: The opposite of the Sun'
+  taskManager: {fileID: 860099712}
+  chalk: {fileID: 330585551}
+--- !u!65 &710373271
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 710373266}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0019999999, y: 0.0030000007, z: 0.00047514605}
+  m_Center: {x: -1.06436866e-10, y: -0.00049999997, z: 0.00023757583}
 --- !u!1 &725688363
 GameObject:
   m_ObjectHideFlags: 0
@@ -8246,7 +8582,7 @@ GameObject:
   - component: {fileID: 730466246}
   - component: {fileID: 730466245}
   m_Layer: 0
-  m_Name: stone.wall (28)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8357,7 +8693,7 @@ GameObject:
   - component: {fileID: 735183984}
   - component: {fileID: 735183987}
   - component: {fileID: 735183986}
-  - component: {fileID: 735183985}
+  - component: {fileID: 735183988}
   m_Layer: 0
   m_Name: chair
   m_TagString: Wood
@@ -8380,28 +8716,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 969687146}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
---- !u!64 &735183985
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 735183983}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -1238218227891777710, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!23 &735183986
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8459,6 +8773,27 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 735183983}
   m_Mesh: {fileID: -1238218227891777710, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!65 &735183988
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735183983}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.007059154, y: 0.007349001, z: 0.013504879}
+  m_Center: {x: -0.00020679111, y: 0.0034660648, z: 0.0067524407}
 --- !u!1 &741019513
 GameObject:
   m_ObjectHideFlags: 0
@@ -8606,6 +8941,143 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 752113338}
   m_Mesh: {fileID: 4915765654554650303, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &760392994
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 760392995}
+  - component: {fileID: 760392997}
+  - component: {fileID: 760392996}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &760392995
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760392994}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1615170283}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &760392996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760392994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: LEAVE TO MENU
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
+  m_sharedMaterial: {fileID: 3439114970417356516, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: -0.76568604, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &760392997
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760392994}
+  m_CullTransparentMesh: 1
 --- !u!1 &760478095
 GameObject:
   m_ObjectHideFlags: 0
@@ -8617,8 +9089,10 @@ GameObject:
   - component: {fileID: 760478096}
   - component: {fileID: 760478098}
   - component: {fileID: 760478097}
+  - component: {fileID: 760478099}
+  - component: {fileID: 760478100}
   m_Layer: 0
-  m_Name: table (2)
+  m_Name: ladder
   m_TagString: Wood
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8632,13 +9106,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 760478095}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5000008, y: -0.49999925, z: -0.49999928, w: 0.5000007}
-  m_LocalPosition: {x: -4.287, y: 2.3603, z: -9.1759}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -3.9298573, y: 2.3603, z: -9.1759}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 969687146}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
+  m_Father: {fileID: 958098228}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!23 &760478097
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8696,6 +9170,47 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 760478095}
   m_Mesh: {fileID: -5636527128564691950, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!114 &760478099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760478095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cde45532fee00a1448dbb814d26c6c22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::cards
+  ID: 2
+  table: {fileID: 1482395097}
+  canvas: {fileID: 2128276811}
+  cardOnHand: {fileID: 1407791066}
+  text: {fileID: 640526744}
+  str1: 'The Ladder: The path to salvation'
+  taskManager: {fileID: 860099712}
+  chalk: {fileID: 330585551}
+--- !u!65 &760478100
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760478095}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0019999999, y: 0.0030000007, z: 0.00070935633}
+  m_Center: {x: -1.06436866e-10, y: -0.0005000148, z: 0.00035468}
 --- !u!1 &775267213
 GameObject:
   m_ObjectHideFlags: 0
@@ -8709,7 +9224,7 @@ GameObject:
   - component: {fileID: 775267216}
   - component: {fileID: 775267215}
   m_Layer: 0
-  m_Name: stone.wall (9)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9142,18 +9657,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ceee1a73abc7e64588b481572d654c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  isPaused: 0
+  pauseMenuUI: {fileID: 106912993}
+  text: {fileID: 1299243105}
+  buttons: {fileID: 1615170282}
   playerSaving: {fileID: 860099710}
   letter: {fileID: 327866838}
   playerController: {fileID: 1036333023}
   torch: {fileID: 330585549}
-  day1Man: {fileID: 0}
-  day2man: {fileID: 0}
+  door: {fileID: 1472590185}
+  day1Man: {fileID: 1238437239}
+  day2man: {fileID: 1804277029}
   day3man: {fileID: 0}
-  dayWoman: {fileID: 0}
-  day2woman: {fileID: 0}
+  dayWoman: {fileID: 521915334}
+  day2woman: {fileID: 1864960950}
   day3woman: {fileID: 0}
-  day1: {fileID: 0}
-  day2: {fileID: 0}
+  day2: {fileID: 472125762}
   day3: {fileID: 0}
 --- !u!114 &860099712
 MonoBehaviour:
@@ -9169,6 +9688,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::taskManager
   torch: {fileID: 330585549}
   letterTask: {fileID: 1507397011}
+  chalk: {fileID: 330585551}
   door: {fileID: 1472590185}
 --- !u!114 &860099713
 MonoBehaviour:
@@ -9196,7 +9716,7 @@ GameObject:
   - component: {fileID: 868015061}
   - component: {fileID: 868015060}
   m_Layer: 0
-  m_Name: stone.wall (33)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9422,7 +9942,7 @@ GameObject:
   - component: {fileID: 870348180}
   - component: {fileID: 870348179}
   m_Layer: 0
-  m_Name: stone.wall (29)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9534,7 +10054,7 @@ GameObject:
   - component: {fileID: 906565230}
   - component: {fileID: 906565229}
   m_Layer: 0
-  m_Name: stone.wall (41)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9739,8 +10259,10 @@ GameObject:
   - component: {fileID: 938704015}
   - component: {fileID: 938704017}
   - component: {fileID: 938704016}
+  - component: {fileID: 938704018}
+  - component: {fileID: 938704019}
   m_Layer: 0
-  m_Name: table (4)
+  m_Name: sun
   m_TagString: Wood
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9754,13 +10276,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 938704014}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5000008, y: -0.49999925, z: -0.49999928, w: 0.5000007}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: -4.108, y: 2.3603, z: -9.241}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 969687146}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
+  m_Father: {fileID: 958098228}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!23 &938704016
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -9818,6 +10340,82 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 938704014}
   m_Mesh: {fileID: 5526304336112455366, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!114 &938704018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938704014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cde45532fee00a1448dbb814d26c6c22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::cards
+  ID: 4
+  table: {fileID: 1482395097}
+  canvas: {fileID: 2128276811}
+  cardOnHand: {fileID: 294069970}
+  text: {fileID: 640526744}
+  str1: 'The Sun: The opposite of the Moon'
+  taskManager: {fileID: 860099712}
+  chalk: {fileID: 330585551}
+--- !u!65 &938704019
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938704014}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0019999999, y: 0.0030000007, z: 0.0005759024}
+  m_Center: {x: -1.06436866e-10, y: -0.0004999999, z: 0.00028795406}
+--- !u!1 &958098227
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 958098228}
+  m_Layer: 0
+  m_Name: cards
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &958098228
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958098227}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1404983957}
+  - {fileID: 760478096}
+  - {fileID: 710373267}
+  - {fileID: 938704015}
+  m_Father: {fileID: 969687146}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &960063435
 GameObject:
   m_ObjectHideFlags: 0
@@ -9830,7 +10428,7 @@ GameObject:
   - component: {fileID: 960063438}
   - component: {fileID: 960063437}
   m_Layer: 0
-  m_Name: stone.wall (45)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10245,11 +10843,8 @@ Transform:
   - {fileID: 1732364189}
   - {fileID: 492187422}
   - {fileID: 1935952487}
-  - {fileID: 1482395093}
-  - {fileID: 1404983957}
-  - {fileID: 760478096}
-  - {fileID: 710373267}
-  - {fileID: 938704015}
+  - {fileID: 1172690241}
+  - {fileID: 958098228}
   - {fileID: 735183984}
   - {fileID: 1586888772}
   - {fileID: 1579225868}
@@ -10340,7 +10935,7 @@ GameObject:
   - component: {fileID: 971916983}
   - component: {fileID: 971916982}
   m_Layer: 0
-  m_Name: stone.wall (35)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10680,7 +11275,7 @@ GameObject:
   - component: {fileID: 986299987}
   - component: {fileID: 986299986}
   m_Layer: 0
-  m_Name: stone.wall (7)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16038,6 +16633,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1804277030}
+  - {fileID: 1238437240}
   m_Father: {fileID: 1881732810}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1019352395
@@ -16565,7 +17161,7 @@ GameObject:
   - component: {fileID: 1057902512}
   - component: {fileID: 1057902511}
   m_Layer: 0
-  m_Name: stone.wall (42)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16859,7 +17455,7 @@ GameObject:
   - component: {fileID: 1089495327}
   - component: {fileID: 1089495326}
   m_Layer: 0
-  m_Name: stone.wall (40)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16971,7 +17567,7 @@ GameObject:
   - component: {fileID: 1121934390}
   - component: {fileID: 1121934389}
   m_Layer: 0
-  m_Name: stone.wall (41)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17403,6 +17999,39 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1172690240
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1172690241}
+  m_Layer: 0
+  m_Name: TableParent
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1172690241
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1172690240}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1194005139}
+  - {fileID: 1482395093}
+  m_Father: {fileID: 969687146}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1183013697
 GameObject:
   m_ObjectHideFlags: 0
@@ -17416,7 +18045,7 @@ GameObject:
   - component: {fileID: 1183013700}
   - component: {fileID: 1183013699}
   m_Layer: 0
-  m_Name: stone.wall (11)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17516,6 +18145,37 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1183013697}
   m_Mesh: {fileID: 9002517487324324762, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &1194005138
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1194005139}
+  m_Layer: 0
+  m_Name: LookAtTable
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1194005139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1194005138}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.012521086, y: -0.76130396, z: 0.64822656, w: 0.007869718}
+  m_LocalPosition: {x: -4.142, y: 3.0526, z: -9.0409}
+  m_LocalScale: {x: 70, y: 70, z: 70}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1172690241}
+  m_LocalEulerAnglesHint: {x: 52.801, y: -167.456, z: 15.362}
 --- !u!1 &1207484081
 GameObject:
   m_ObjectHideFlags: 0
@@ -17529,7 +18189,7 @@ GameObject:
   - component: {fileID: 1207484084}
   - component: {fileID: 1207484083}
   m_Layer: 0
-  m_Name: stone.wall (39)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17641,7 +18301,7 @@ GameObject:
   - component: {fileID: 1228795902}
   - component: {fileID: 1228795901}
   m_Layer: 0
-  m_Name: stone.wall (40)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17982,7 +18642,7 @@ GameObject:
   - component: {fileID: 1235022247}
   - component: {fileID: 1235022246}
   m_Layer: 0
-  m_Name: stone.wall (18)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18095,7 +18755,7 @@ GameObject:
   - component: {fileID: 1236815603}
   - component: {fileID: 1236815602}
   m_Layer: 0
-  m_Name: stone.wall (34)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18195,6 +18855,97 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1236815600}
   m_Mesh: {fileID: 8927679865001082402, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!1 &1238437239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1238437240}
+  - component: {fileID: 1238437241}
+  m_Layer: 0
+  m_Name: man looking
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1238437240
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238437239}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.968, y: 1.25001, z: -8.720802}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1012175079}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1238437241
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238437239}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: b27c711db6beb6b4db47a21d562df2bc, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2, y: 2.6166666}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &1244042417
 GameObject:
   m_ObjectHideFlags: 0
@@ -18397,7 +19148,7 @@ GameObject:
   - component: {fileID: 1290303079}
   - component: {fileID: 1290303078}
   m_Layer: 0
-  m_Name: stone.wall (4)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18510,7 +19261,7 @@ GameObject:
   - component: {fileID: 1292582465}
   - component: {fileID: 1292582464}
   m_Layer: 0
-  m_Name: stone.wall (6)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18853,9 +19604,7 @@ MonoBehaviour:
   closet: {fileID: 330585548}
   canvas: {fileID: 2128276811}
   text: {fileID: 640526744}
-  str1: ': Reki'
-  str2: ': Stick'
-  str3: ': trunk'
+  str1: 'mask: stick'
   taskManager: {fileID: 860099712}
 --- !u!1 &1299243105
 GameObject:
@@ -18914,9 +19663,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'To be blessed by the light of our brightest lord, have the mind of a prey
-    and the body of a beast. Take the only piece of him that we can control and scatter
-    it around your dwelling place.    '
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
   m_sharedMaterial: {fileID: 3439114970417356516, guid: 95cc87725a00f8a4b9122a92381e9927, type: 2}
@@ -19009,7 +19756,7 @@ GameObject:
   - component: {fileID: 1310840284}
   - component: {fileID: 1310840283}
   m_Layer: 0
-  m_Name: stone.wall (21)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19235,7 +19982,7 @@ GameObject:
   - component: {fileID: 1337525476}
   - component: {fileID: 1337525475}
   m_Layer: 0
-  m_Name: stone.wall (14)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19348,7 +20095,7 @@ GameObject:
   - component: {fileID: 1344511550}
   - component: {fileID: 1344511549}
   m_Layer: 0
-  m_Name: stone.wall (37)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19730,8 +20477,10 @@ GameObject:
   - component: {fileID: 1404983957}
   - component: {fileID: 1404983959}
   - component: {fileID: 1404983958}
+  - component: {fileID: 1404983960}
+  - component: {fileID: 1404983961}
   m_Layer: 0
-  m_Name: table (1)
+  m_Name: cross
   m_TagString: Wood
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19745,13 +20494,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1404983956}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5000008, y: -0.49999925, z: -0.49999928, w: 0.5000007}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: -4.287, y: 2.3603, z: -9.049}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 969687146}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
+  m_Father: {fileID: 958098228}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!23 &1404983958
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -19809,6 +20558,137 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1404983956}
   m_Mesh: {fileID: 308003266572739335, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!114 &1404983960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404983956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cde45532fee00a1448dbb814d26c6c22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::cards
+  ID: 1
+  table: {fileID: 1482395097}
+  canvas: {fileID: 2128276811}
+  cardOnHand: {fileID: 167101536}
+  text: {fileID: 640526744}
+  str1: 'The Cross: Symbol of the False God '
+  taskManager: {fileID: 860099712}
+  chalk: {fileID: 330585551}
+--- !u!65 &1404983961
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404983956}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0019999999, y: 0.0030000007, z: 0.0006750364}
+  m_Center: {x: -1.06436866e-10, y: -0.0005000148, z: 0.00033752015}
+--- !u!1 &1407791066
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1407791067}
+  - component: {fileID: 1407791069}
+  - component: {fileID: 1407791068}
+  m_Layer: 0
+  m_Name: ladder
+  m_TagString: Wood
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1407791067
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1407791066}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: -0.00000035762784}
+  m_LocalPosition: {x: -0.13899994, y: -0.111, z: 0.2989998}
+  m_LocalScale: {x: 30, y: 30, z: 30}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 330585546}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!23 &1407791068
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1407791066}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 46d603bace596064ba3cbcf7caf0997f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1407791069
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1407791066}
+  m_Mesh: {fileID: -5636527128564691950, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!1 &1424523509
 GameObject:
   m_ObjectHideFlags: 0
@@ -19822,7 +20702,7 @@ GameObject:
   - component: {fileID: 1424523512}
   - component: {fileID: 1424523511}
   m_Layer: 0
-  m_Name: stone.wall (30)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19975,6 +20855,96 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.010699949, y: 0.0064750817, z: 0.0020294292}
   m_Center: {x: -0.0053499728, y: -0.0068394467, z: -0.0010147146}
+--- !u!1 &1448517450
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1448517451}
+  - component: {fileID: 1448517453}
+  - component: {fileID: 1448517452}
+  m_Layer: 0
+  m_Name: moon
+  m_TagString: Wood
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1448517451
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448517450}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: -0.00000035762784}
+  m_LocalPosition: {x: -0.13899994, y: -0.111, z: 0.2989998}
+  m_LocalScale: {x: 30, y: 30, z: 30}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 330585546}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!23 &1448517452
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448517450}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 46d603bace596064ba3cbcf7caf0997f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1448517453
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448517450}
+  m_Mesh: {fileID: 8100363534820683418, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!1 &1472590179
 GameObject:
   m_ObjectHideFlags: 0
@@ -20158,6 +21128,48 @@ MonoBehaviour:
   - passed
   - passed
   - ' '
+  day2:
+  - 
+  - 
+  - 
+  - 
+  - 
+  day2p:
+  - 0
+  - 0
+  - 0
+  - 00000
+  - 
+  day2f:
+  - 9
+  - 999
+  - 999
+  - 999
+  - 
+  day3:
+  - 
+  - 
+  - 
+  - 
+  - 
+  day3p:
+  - 
+  - 
+  - 
+  - 
+  - 
+  day3f:
+  - 
+  - 
+  - 
+  - 
+  - 
+  dayDead:
+  - 
+  - 
+  - 
+  - 
+  - 
 --- !u!1 &1482395092
 GameObject:
   m_ObjectHideFlags: 0
@@ -20170,6 +21182,7 @@ GameObject:
   - component: {fileID: 1482395096}
   - component: {fileID: 1482395095}
   - component: {fileID: 1482395094}
+  - component: {fileID: 1482395097}
   m_Layer: 0
   m_Name: table
   m_TagString: Wood
@@ -20186,11 +21199,11 @@ Transform:
   m_GameObject: {fileID: 1482395092}
   serializedVersion: 2
   m_LocalRotation: {x: -0.5000008, y: -0.49999925, z: -0.49999928, w: 0.5000007}
-  m_LocalPosition: {x: -4.287, y: 1.795824, z: -8.883}
+  m_LocalPosition: {x: -4.287, y: 1.7958242, z: -8.883}
   m_LocalScale: {x: 70, y: 70, z: 70}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 969687146}
+  m_Father: {fileID: 1172690241}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
 --- !u!64 &1482395094
 MeshCollider:
@@ -20271,6 +21284,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1482395092}
   m_Mesh: {fileID: -6317805809608689028, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!114 &1482395097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1482395092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fe18fbdc3f63ad4188a0f9b48661395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::table
+  mainCamera: {fileID: 330585545}
+  focusPoint: {fileID: 1194005139}
+  playerController: {fileID: 1036333023}
+  interactRange: 2
 --- !u!1 &1483898032
 GameObject:
   m_ObjectHideFlags: 0
@@ -20411,7 +21440,7 @@ GameObject:
   - component: {fileID: 1500586948}
   - component: {fileID: 1500586947}
   m_Layer: 0
-  m_Name: stone.wall (23)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20563,12 +21592,13 @@ MonoBehaviour:
   letter1: 'To be blessed by the light of our brightest lord, have the mind of a
     prey and the body of a beast. Take the only piece of him that we can control
     and scatter it around your dwelling place. '
-  letter2: 
+  letter2: letter2
   letter3: 
   letter4: 
   closet: {fileID: 330585548}
   torch: {fileID: 330585549}
   taskManager: {fileID: 860099712}
+  table: {fileID: 1482395097}
 --- !u!1 &1508173768
 GameObject:
   m_ObjectHideFlags: 0
@@ -25786,7 +26816,7 @@ GameObject:
   - component: {fileID: 1579225868}
   - component: {fileID: 1579225871}
   - component: {fileID: 1579225870}
-  - component: {fileID: 1579225869}
+  - component: {fileID: 1579225872}
   m_Layer: 0
   m_Name: chair (3)
   m_TagString: Wood
@@ -25809,28 +26839,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 969687146}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 132.539}
---- !u!64 &1579225869
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1579225867}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -1238218227891777710, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!23 &1579225870
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -25888,6 +26896,27 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1579225867}
   m_Mesh: {fileID: -1238218227891777710, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!65 &1579225872
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579225867}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0070591546, y: 0.0073490012, z: 0.0135048805}
+  m_Center: {x: -0.00020680568, y: 0.0034660646, z: 0.006752441}
 --- !u!1 &1579595903
 GameObject:
   m_ObjectHideFlags: 0
@@ -26069,7 +27098,7 @@ GameObject:
   - component: {fileID: 1586888772}
   - component: {fileID: 1586888775}
   - component: {fileID: 1586888774}
-  - component: {fileID: 1586888773}
+  - component: {fileID: 1586888776}
   m_Layer: 0
   m_Name: chair (1)
   m_TagString: Wood
@@ -26092,28 +27121,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 969687146}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 3.052}
---- !u!64 &1586888773
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1586888771}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -1238218227891777710, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
 --- !u!23 &1586888774
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -26171,6 +27178,27 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1586888771}
   m_Mesh: {fileID: -1238218227891777710, guid: 3d14766c6cbf6064c8649b313f40b6f4, type: 3}
+--- !u!65 &1586888776
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586888771}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.007059153, y: 0.0073490012, z: 0.01350488}
+  m_Center: {x: -0.00020678721, y: 0.0034660655, z: 0.0067524416}
 --- !u!1 &1587272149
 GameObject:
   m_ObjectHideFlags: 0
@@ -26401,6 +27429,139 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &1615170282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1615170283}
+  - component: {fileID: 1615170286}
+  - component: {fileID: 1615170285}
+  - component: {fileID: 1615170284}
+  m_Layer: 5
+  m_Name: Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1615170283
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1615170282}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 760392995}
+  m_Father: {fileID: 1953615948}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -369.5, y: -233}
+  m_SizeDelta: {x: 180, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1615170284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1615170282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 0, g: 0, b: 0, a: 0}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 0}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 0}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1615170285}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 860099711}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: QuitToMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1615170285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1615170282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1615170286
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1615170282}
+  m_CullTransparentMesh: 1
 --- !u!1 &1625427756
 GameObject:
   m_ObjectHideFlags: 0
@@ -26511,8 +27672,6 @@ MonoBehaviour:
   canvas: {fileID: 2128276811}
   text: {fileID: 640526744}
   str1: '": This is a feather shirt"'
-  str2: ': Tough like a bear and heavy like a today''s worth of hay labor.'
-  str3: ': Traditional robes used for gatherings and memorials.'
   taskManager: {fileID: 860099712}
 --- !u!65 &1625427761
 BoxCollider:
@@ -27374,9 +28533,7 @@ MonoBehaviour:
   closet: {fileID: 330585548}
   canvas: {fileID: 2128276811}
   text: {fileID: 640526744}
-  str1: 
-  str2: 
-  str3: 
+  str1: ': Robes'
   taskManager: {fileID: 860099712}
 --- !u!65 &1713564000
 BoxCollider:
@@ -27525,7 +28682,7 @@ GameObject:
   - component: {fileID: 1738375038}
   - component: {fileID: 1738375037}
   m_Layer: 0
-  m_Name: stone.wall (19)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27638,7 +28795,7 @@ GameObject:
   - component: {fileID: 1739494686}
   - component: {fileID: 1739494685}
   m_Layer: 0
-  m_Name: stone.wall (13)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27750,7 +28907,7 @@ GameObject:
   - component: {fileID: 1755221033}
   - component: {fileID: 1755221032}
   m_Layer: 0
-  m_Name: stone.wall (47)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27987,7 +29144,7 @@ GameObject:
   - component: {fileID: 1770885023}
   - component: {fileID: 1770885022}
   m_Layer: 0
-  m_Name: stone.wall (24)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28100,7 +29257,7 @@ GameObject:
   - component: {fileID: 1775730597}
   - component: {fileID: 1775730596}
   m_Layer: 0
-  m_Name: stone.wall (31)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28326,7 +29483,7 @@ GameObject:
   - component: {fileID: 1794459669}
   - component: {fileID: 1794459668}
   m_Layer: 0
-  m_Name: stone.wall (40)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28437,7 +29594,7 @@ GameObject:
   - component: {fileID: 1795267994}
   - component: {fileID: 1795267993}
   m_Layer: 0
-  m_Name: Decal Projector
+  m_Name: stair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28455,9 +29612,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.DecalProjector
-  m_Material: {fileID: 2100000, guid: ce0b52cef8d5b7d43bfdd4ec8302cb8a, type: 2}
+  m_Material: {fileID: 2100000, guid: d0ac13223fc8a394ca75fcf65d4e091d, type: 2}
   m_DrawDistance: 1000
-  m_FadeScale: 0.9
+  m_FadeScale: 1
   m_StartAngleFade: 180
   m_EndAngleFade: 180
   m_UVScale: {x: 1, y: 1}
@@ -28481,11 +29638,11 @@ Transform:
   m_GameObject: {fileID: 1795267992}
   serializedVersion: 2
   m_LocalRotation: {x: 0.0000004768371, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -8.842, y: 1.092, z: -9.417}
+  m_LocalPosition: {x: -0.089019775, y: 0.09897995, z: -1.24226}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1864960951}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1798303273
 GameObject:
@@ -28881,7 +30038,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1804277030
 Transform:
   m_ObjectHideFlags: 0
@@ -28969,7 +30126,7 @@ GameObject:
   - component: {fileID: 1804988376}
   - component: {fileID: 1804988375}
   m_Layer: 0
-  m_Name: stone.wall (15)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29172,7 +30329,7 @@ GameObject:
   - component: {fileID: 1826185913}
   - component: {fileID: 1826185912}
   m_Layer: 0
-  m_Name: stone.wall (36)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29401,7 +30558,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1864960951
 Transform:
   m_ObjectHideFlags: 0
@@ -29414,7 +30571,8 @@ Transform:
   m_LocalPosition: {x: 3.25, y: 1.21, z: -6.191}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1795267994}
   m_Father: {fileID: 543789399}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1864960952
@@ -29570,6 +30728,7 @@ Transform:
   - {fileID: 1755221031}
   - {fileID: 1057902510}
   - {fileID: 1794459667}
+  - {fileID: 42172508}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1907484901
@@ -29865,6 +31024,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1299243106}
+  - {fileID: 1615170283}
   m_Father: {fileID: 106912994}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -30153,9 +31313,7 @@ MonoBehaviour:
   closet: {fileID: 330585548}
   canvas: {fileID: 2128276811}
   text: {fileID: 640526744}
-  str1: ': Reki'
-  str2: ': Stick'
-  str3: ': trunk'
+  str1: 'mask: teno'
   taskManager: {fileID: 860099712}
 --- !u!1 &2011519103
 GameObject:
@@ -30170,7 +31328,7 @@ GameObject:
   - component: {fileID: 2011519106}
   - component: {fileID: 2011519105}
   m_Layer: 0
-  m_Name: stone.wall (38)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30379,9 +31537,7 @@ MonoBehaviour:
   closet: {fileID: 330585548}
   canvas: {fileID: 2128276811}
   text: {fileID: 640526744}
-  str1: 
-  str2: 
-  str3: 
+  str1: ': Wicker shirt'
   taskManager: {fileID: 860099712}
 --- !u!65 &2017801241
 BoxCollider:
@@ -30416,7 +31572,7 @@ GameObject:
   - component: {fileID: 2039442273}
   - component: {fileID: 2039442272}
   m_Layer: 0
-  m_Name: stone.wall (43)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30507,7 +31663,7 @@ GameObject:
   - component: {fileID: 2045921154}
   - component: {fileID: 2045921153}
   m_Layer: 0
-  m_Name: stone.wall (25)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30786,7 +31942,7 @@ GameObject:
   - component: {fileID: 2055342452}
   - component: {fileID: 2055342451}
   m_Layer: 0
-  m_Name: stone.wall (46)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31134,7 +32290,7 @@ GameObject:
   - component: {fileID: 2121654385}
   - component: {fileID: 2121654384}
   m_Layer: 0
-  m_Name: stone.wall (41)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31477,7 +32633,7 @@ GameObject:
   - component: {fileID: 2136934580}
   - component: {fileID: 2136934579}
   m_Layer: 0
-  m_Name: stone.wall (16)
+  m_Name: stone wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31799,5 +32955,3 @@ SceneRoots:
   - {fileID: 462889678}
   - {fileID: 531524731}
   - {fileID: 203078906}
-  - {fileID: 42172508}
-  - {fileID: 1795267994}

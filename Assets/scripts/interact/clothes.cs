@@ -10,13 +10,14 @@ public class clothes : MonoBehaviour
     public static Queue<GameObject> Actions = new Queue<GameObject>();
     public GameObject canvas;
     public TMP_Text text;
-    public string str1, str2, str3;
+    public string str1 ;
     public taskManager taskManager;
     //public GameObject label;
     private void Awake()
     {
         count = 0;
         gameObject.SetActive(true);
+        Actions.Clear();
     }
     void Start()
     {
@@ -33,7 +34,7 @@ public class clothes : MonoBehaviour
         if (closet.interact())
         {
             canvas.SetActive(true);
-            checkID();
+            text.text = gameObject.name + str1;
             if (Input.GetKeyDown(KeyCode.Mouse0))
             {
                 Vector2 findMouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
@@ -67,27 +68,6 @@ public class clothes : MonoBehaviour
     {
         canvas.SetActive(false);
     }
-    private void checkID()
-    {
-        switch (ID)
-        {
-            case 1:
-                {
-                    text.text = gameObject.name +str1;
-                    break;
-                }
-            case 2:
-                {
-                    text.text = gameObject.name + str2;
-                    break;
-                }
-            case 3:
-                {
-                    text.text = gameObject.name +str3;
-                    break;
-                }
-            default: { break; }
-        }
-    }
+     
      
 }

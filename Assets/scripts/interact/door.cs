@@ -25,7 +25,7 @@ public class door : InherInteract
 
    
     [TextArea(3, 10)]
-    public string[] pages,day1,day1f,day1p;
+    public string[] pages,day1,day1f,day1p,day2,day2p,day2f,day3,day3p,day3f,dayDead;
     //public List<(string key,int value)> terminalChoice = new List<(string,int)>();// TENO THIS IS THE PAGES
 
     private float charsPerSecond = 17f;
@@ -144,7 +144,15 @@ public class door : InherInteract
                 }
             case 2:
                 {
-
+                    if (taskManager.bothEmpty())
+                    {
+                        pages = day2;
+                        letterp = true;
+                    } else if (taskManager.checkClothesAndMasks())
+                    {
+                        pages = day2p; letterp = false;
+                    }
+                    else { pages = day2f;letterp = false;gameManager.count = gameManager.count +1 ; Debug.Log("lol"); }
                     break;
                 }
             case 3:
