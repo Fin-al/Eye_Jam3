@@ -29,11 +29,13 @@ public class GameManager : MonoBehaviour
         if (!playerSaving.check())
         {
             gameStatus = 0;
+            Debug.Log("HELLO");
         }
+        else playerSaving.load();
         if (gameStatus == 1)
         {
             ChangeLetter(true); day1Man.SetActive(true);
-            dayWoman.SetActive(true);
+            dayWoman.SetActive(true); Debug.Log("HELLO1");
         }
         else if (gameStatus == 2)
         {
@@ -51,7 +53,7 @@ public class GameManager : MonoBehaviour
         }
         else if (gameStatus == 0)
         {
-            gameStatus = 1;
+            gameStatus = 1; Debug.Log("HELLOZero");
             ChangeLetter(true);
             playerSaving.SaveGame(); dayWoman.SetActive(true);
             day1Man.SetActive(true);

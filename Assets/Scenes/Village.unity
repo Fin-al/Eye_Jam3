@@ -21112,23 +21112,28 @@ MonoBehaviour:
   - Im a fraud
   - 
   day1:
-  - hiiiiiiiiiiiiiiiiiiiiiiiiiii
-  - hiiiiiiiiiiiiiiiiii
-  - hiiiiiiiiiiiiiiiiii
-  - hiiiiiiiiiiiiiiiiii
-  - 
-  day1f:
-  - failed
-  - failed
-  - failed
-  - failed
-  - 
-  day1p:
-  - passed
-  - passed
-  - passed
-  - passed
+  - 'Before there was time, there was anything.  Before there was anything, there
+    was nothing.   '
+  - 'And before there was nothing, there was Him. My child, the Wicker Man has seen
+    everything and knows everything.   '
+  - 'He knows you are seeking for salvation. But he cannot give it yet, until you
+    are deemed worthy.    '
+  - 'Here Child, follow the words of the Wicker Man and we shall see if you are ready
+    for his love.       '
   - ' '
+  day1f:
+  - 'Child! You''ve disappointed the Wicker Man, but don''t be afraid he is very
+    forgiving.      '
+  - 'Sadly child, you are yet from receiving his love. We found a rat in our flock
+    and we fear more from the false king are coming.      '
+  - 'Rest now, while we take care of our vermin. Soon you will be saved.      '
+  - failed
+  day1p:
+  - 'Child! You managed to please the Wicker Man with your understanding of his words.       '
+  - 'Sadly child, you are yet from receiving his love. We found a rat in our flock
+    and we fear more from the false king are coming.       '
+  - 'Rest now, while we take care of our vermin. Soon you will be saved.      '
+  - passed
   day2:
   - 
   - 
