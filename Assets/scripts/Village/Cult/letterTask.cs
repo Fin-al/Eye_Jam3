@@ -11,6 +11,7 @@ public class letterTask : MonoBehaviour
     public closet closet;
     public torch torch;
     public taskManager taskManager;
+    public table table;
     void Start()
     {
         isLetter = false;
@@ -26,8 +27,8 @@ public class letterTask : MonoBehaviour
             taskParent.SetActive(false);
             ShowInteraction.instance.interact("task", false);
             ShowInteraction.instance.dotonOrOFF(true);
-       
 
+            Debug.Log("LOL");
 
         }
     }
@@ -39,17 +40,20 @@ public class letterTask : MonoBehaviour
         ShowInteraction.instance.dotonOrOFF(false);
         isLetter = true;
         closet.changeLetterBool(true);
+        
         torch.forCandles(true);
         taskManager.changeTaskbool(true);
         switch (GameManager.gameStatus)
         {
             case 1:
                 {
+                    torch.forCandles(true);
                     task.text = letter1;
                     break;
                 }
                 case 2:
                 {
+                    table.changeLetterBool(true);
                     task.text = letter2;
                     break;
                 }

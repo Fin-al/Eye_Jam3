@@ -10,12 +10,13 @@ public class masks : MonoBehaviour
     public static Queue<GameObject> Actions2 = new Queue<GameObject>();
     public GameObject canvas;
     public TMP_Text text;
-    public string str1, str2, str3; public taskManager taskManager;
+    public string str1 ; public taskManager taskManager;
     //public GameObject label;
     private void Awake()
     {
         count2 = 0;
         gameObject.SetActive(true);
+        text.text = gameObject.name + str1; Actions2.Clear();
     }
     void Start()
     {
@@ -32,7 +33,8 @@ public class masks : MonoBehaviour
         if (closet.interact())
         {
             canvas.SetActive(true);
-            checkID();
+            
+            text.text = gameObject.name + str1;
             if (Input.GetKeyDown(KeyCode.Mouse0))
             {
                 Vector2 findMouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
@@ -67,27 +69,6 @@ public class masks : MonoBehaviour
     {
         canvas.SetActive(false);
     }
-    private void checkID()
-    {
-        switch (ID)
-        {
-            case 1:
-                {
-                    text.text = gameObject.name + str1;
-                    break;
-                }
-            case 2:
-                {
-                    text.text = gameObject.name + str2;
-                    break;
-                }
-            case 3:
-                {
-                    text.text = gameObject.name + str3;
-                    break;
-                }
-            default: { break; }
-        }
-    }
+     
      
 }
