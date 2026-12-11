@@ -14,6 +14,7 @@ public class InherInteract : MonoBehaviour
     public Transform focusPoint;
     public FPSController playerController;
     public float interactRange = 3f;
+   
     // public CameraBob CameraBob;
 
     protected Transform player;
@@ -50,13 +51,15 @@ public class InherInteract : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.E) && !interacting)
             {
                 ShowInteraction.instance.changeInteract("Press Q to exit");
+                 
                 LookAtObj();
                 interacting=true;
             }
             else if (Input.GetKeyDown(KeyCode.Q) && interacting)
             {
                 interacting = false;
-                ShowInteraction.instance.changeInteract("Press E to Interact");
+                ShowInteraction.instance.changeInteract("Press E to Interact");  
+                
                 MovingAway();
 
             }
