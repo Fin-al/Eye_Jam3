@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 29dce09bc3ddd524b8dbf901f45b5594
+guid: 915d3c1ccb9220645b40f75b25373a70
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: spritesheet_0
+      name: fireplace fire_0
       rect:
         serializedVersion: 2
-        x: 569
-        y: 5479
-        width: 736
-        height: 1001
+        x: 546
+        y: 5504
+        width: 703
+        height: 819
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -112,20 +112,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9b0f8aa970feb5645a7d24a75a76d21e
-      internalID: -1003953546
+      spriteID: 05cd4c83a7753fe428e894d865d41462
+      internalID: -1074205386
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_2
+      name: fireplace fire_1
       rect:
         serializedVersion: 2
-        x: 2508
-        y: 5485
-        width: 709
-        height: 901
+        x: 2489
+        y: 5507
+        width: 671
+        height: 854
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,20 +134,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 61d98b45e973f1944b78df65d9deb672
-      internalID: 259652665
+      spriteID: d67a9dff5f78a8a45b6673b2c06ab732
+      internalID: -1437840215
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_4
+      name: fireplace fire_2
       rect:
         serializedVersion: 2
-        x: 4436
-        y: 5472
-        width: 708
-        height: 918
+        x: 4413
+        y: 5498
+        width: 674
+        height: 870
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,20 +156,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b91f136b2a9a8234b9eb0aea934b9031
-      internalID: -1109658909
+      spriteID: 6025a946c15d4dd498eaa99417dadba9
+      internalID: -479883594
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_6
+      name: fireplace fire_3
       rect:
         serializedVersion: 2
-        x: 578
-        y: 4390
-        width: 724
-        height: 886
+        x: 559
+        y: 4415
+        width: 686
+        height: 842
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -178,20 +178,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1c045c04a5bdedf46b9cfb0b58770879
-      internalID: 1135954300
+      spriteID: 4bc95a72c5800b74aa7b231cd698f156
+      internalID: 930149223
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_8
+      name: fireplace fire_4
       rect:
         serializedVersion: 2
-        x: 2508
-        y: 4393
-        width: 722
-        height: 876
+        x: 2489
+        y: 4416
+        width: 684
+        height: 832
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -200,64 +200,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 521e7ba5291492f40a12135d48cda67a
-      internalID: 1548058127
+      spriteID: 05b203d562ec3cd42af4d0743a5c0313
+      internalID: 433156047
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_10
+      name: fireplace fire_5
       rect:
         serializedVersion: 2
-        x: 4402
-        y: 4400
-        width: 746
-        height: 904
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2a9557b5ba3636042adcf9f8080991c6
-      internalID: 353105523
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet_12
-      rect:
-        serializedVersion: 2
-        x: 578
-        y: 3318
-        width: 715
-        height: 917
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2ba7461ff1b22d848ab6d4d9356ce702
-      internalID: -360418250
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet_14
-      rect:
-        serializedVersion: 2
-        x: 2511
-        y: 3311
+        x: 4385
+        y: 4425
         width: 706
-        height: 902
+        height: 857
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -266,20 +222,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6d227a0a24cbea8408897bf3581281c3
-      internalID: -1323123463
+      spriteID: 11d29c17116240d4e8169d45c12c215e
+      internalID: 1903323190
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_16
+      name: fireplace fire_6
       rect:
         serializedVersion: 2
-        x: 4426
-        y: 3311
-        width: 718
-        height: 873
+        x: 559
+        y: 3343
+        width: 677
+        height: 867
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -288,20 +244,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 51ff63b4d65f04e49b33d5fd6b25624a
-      internalID: -1079950649
+      spriteID: 86a48725fd3f50641bf8c5dd97db87f2
+      internalID: -1700584789
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_18
+      name: fireplace fire_7
       rect:
         serializedVersion: 2
-        x: 574
-        y: 2232
-        width: 735
-        height: 876
+        x: 2492
+        y: 3333
+        width: 668
+        height: 858
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -310,20 +266,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 39811ecb81c3dca4aa2e57fcf0ea11b8
-      internalID: -2038104326
+      spriteID: 7a0c9264891d3aa4891aabc6d370432f
+      internalID: 280406574
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_20
+      name: fireplace fire_8
       rect:
         serializedVersion: 2
-        x: 2496
-        y: 2239
-        width: 734
-        height: 876
+        x: 4407
+        y: 3333
+        width: 680
+        height: 832
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -332,20 +288,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d7169150e6426aa4ea3cb399ae35c0c4
-      internalID: 448475467
+      spriteID: 1ba0d730e7e7c1642a254d4d332f7e6f
+      internalID: 1329453554
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_22
+      name: fireplace fire_9
       rect:
         serializedVersion: 2
-        x: 4423
-        y: 2235
-        width: 712
-        height: 912
+        x: 555
+        y: 2254
+        width: 697
+        height: 832
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -354,20 +310,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bfe7197a41106ad48b857b9063327f91
-      internalID: -813020003
+      spriteID: 1d86b9afb3b3dfb43bfa0acc7972fe3a
+      internalID: 878646702
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_24
+      name: fireplace fire_10
       rect:
         serializedVersion: 2
-        x: 581
-        y: 1160
-        width: 727
-        height: 906
+        x: 2477
+        y: 2264
+        width: 696
+        height: 829
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -376,20 +332,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 51284be48f3ee574280037492e865f81
-      internalID: 1155066121
+      spriteID: 2a4c494a9bf9cf24396f57b801ea627e
+      internalID: 956591668
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_26
+      name: fireplace fire_11
       rect:
         serializedVersion: 2
-        x: 2502
-        y: 1153
-        width: 721
-        height: 889
+        x: 4401
+        y: 2261
+        width: 677
+        height: 860
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -398,20 +354,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8afba52e5a8b3964b8065cef7b759ffe
-      internalID: 1494350317
+      spriteID: b87955fa17d065d4fa144f68294e55a2
+      internalID: 851771047
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_28
+      name: fireplace fire_12
       rect:
         serializedVersion: 2
-        x: 4420
-        y: 1157
-        width: 728
-        height: 866
+        x: 562
+        y: 1182
+        width: 687
+        height: 860
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -420,20 +376,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 86d40c24044deed45bb2e91ec29a5016
-      internalID: 1832997525
+      spriteID: 1fba8cc97bcade64cb27a138d5224e58
+      internalID: 1399653243
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_30
+      name: fireplace fire_13
       rect:
         serializedVersion: 2
-        x: 578
-        y: 78
-        width: 731
-        height: 892
+        x: 2480
+        y: 1175
+        width: 686
+        height: 845
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -442,8 +398,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 652df653b82023640b34eb6fc6d264e7
-      internalID: -1741471359
+      spriteID: ea758a6cc3f97ec44991878d9b57d265
+      internalID: -141052089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireplace fire_14
+      rect:
+        serializedVersion: 2
+        x: 4401
+        y: 1182
+        width: 693
+        height: 822
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5175b69032bb5604f88978214a4647e0
+      internalID: 2010963685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireplace fire_15
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 100
+        width: 690
+        height: 844
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90303ef363637904fa7a5befd88d20b4
+      internalID: -1151958619
       vertices: []
       indices: 
       edges: []
@@ -452,7 +452,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 12982fc954ae78e4d82938225f770b60
+    spriteID: 8c5c90cdd5bcc354087f7f07d4cc415a
     internalID: 0
     vertices: []
     indices: 
@@ -464,38 +464,22 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      spritesheet_0: -1003953546
-      spritesheet_1: 1308020864
-      spritesheet_10: 353105523
-      spritesheet_11: 946262686
-      spritesheet_12: -360418250
-      spritesheet_13: -589257610
-      spritesheet_14: -1323123463
-      spritesheet_15: -791831287
-      spritesheet_16: -1079950649
-      spritesheet_17: -1239235242
-      spritesheet_18: -2038104326
-      spritesheet_19: 1303485431
-      spritesheet_2: 259652665
-      spritesheet_20: 448475467
-      spritesheet_21: 686900287
-      spritesheet_22: -813020003
-      spritesheet_23: -88209391
-      spritesheet_24: 1155066121
-      spritesheet_25: -1912868857
-      spritesheet_26: 1494350317
-      spritesheet_27: 867224109
-      spritesheet_28: 1832997525
-      spritesheet_29: -225181053
-      spritesheet_3: 1514745757
-      spritesheet_30: -1741471359
-      spritesheet_31: 1246801567
-      spritesheet_4: -1109658909
-      spritesheet_5: 664784789
-      spritesheet_6: 1135954300
-      spritesheet_7: 1066574215
-      spritesheet_8: 1548058127
-      spritesheet_9: 2019869013
+      fireplace fire_0: -1074205386
+      fireplace fire_1: -1437840215
+      fireplace fire_10: 956591668
+      fireplace fire_11: 851771047
+      fireplace fire_12: 1399653243
+      fireplace fire_13: -141052089
+      fireplace fire_14: 2010963685
+      fireplace fire_15: -1151958619
+      fireplace fire_2: -479883594
+      fireplace fire_3: 930149223
+      fireplace fire_4: 433156047
+      fireplace fire_5: 1903323190
+      fireplace fire_6: -1700584789
+      fireplace fire_7: 280406574
+      fireplace fire_8: 1329453554
+      fireplace fire_9: 878646702
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

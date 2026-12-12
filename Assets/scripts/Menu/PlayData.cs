@@ -9,6 +9,7 @@ public class PlayData
     public float[] cameraPos;
     public float[] cameraRot;
     public string lang;
+    public int countFails;
     public int gameStatus;
  
 }
