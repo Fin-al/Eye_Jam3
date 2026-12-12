@@ -72,9 +72,9 @@ public class cards : MonoBehaviour
             }
 
         }
-        else
+        else if(!table.interact())
         {
-
+            canvas.SetActive(false);
 
 
         }

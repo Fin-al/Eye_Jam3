@@ -37,6 +37,7 @@ public class clothes : MonoBehaviour
             text.text = gameObject.name + str1;
             if (Input.GetKeyDown(KeyCode.Mouse0))
             {
+                canvas.SetActive(false);
                 Vector2 findMouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
                 //label.transform.position = findMouse;
                 if (Actions.Count == 0)
@@ -55,13 +56,14 @@ public class clothes : MonoBehaviour
                 }
                 taskManager.getShirt(Actions.Peek().name);
             }
-             
+
         }
         else
+
         {
-            
+            canvas.SetActive(false);
         }
-        
+
 
     }
     private void OnMouseExit()

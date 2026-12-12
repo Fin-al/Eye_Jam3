@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class table : InherInteract
 {
+    public GameObject canvas;
     private bool readLetter;
     protected virtual void Update()
     {
@@ -22,7 +23,7 @@ public class table : InherInteract
             {
                 interacting = false;
                 ShowInteraction.instance.changeInteract("Press E to Interact");
-
+                canvas.SetActive(false);
                 MovingAway();
 
             }

@@ -4,6 +4,7 @@ public class closet : InherInteract
 {
    
     public Animator animator;
+    public GameObject canvas;
     private bool readLetter;
     
     protected void Awake()
@@ -44,6 +45,7 @@ public class closet : InherInteract
                 interacting = false;
                
                 ShowInteraction.instance.changeInteract("Press E to Interact");
+                canvas.SetActive(false);
                 animator.ResetTrigger("ClosetOpen");
                 animator.SetTrigger("ClosetClose");
                 MovingAway();

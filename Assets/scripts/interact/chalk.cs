@@ -55,7 +55,7 @@ public class chalk : MonoBehaviour
 
         }else {
           
-            ShowInteraction.instance.interact("wall", false);
+           
         }
     }
     public void gotCard(int num)
