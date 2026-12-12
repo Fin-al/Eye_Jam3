@@ -28,6 +28,7 @@ public class ShowInteraction : MonoBehaviour
             dot.gameObject.SetActive(false);
             textparent.SetActive(true);
             Owner = owner;
+             
         //    Cursor.visible = true;
         //    Cursor.SetCursor(cursor, Vector2.zero, CursorMode.ForceSoftware);
         }
@@ -36,7 +37,7 @@ public class ShowInteraction : MonoBehaviour
             //Cursor.visible = false;
             //Cursor.SetCursor(null, Vector2.zero, CursorMode.ForceSoftware);
             textparent.SetActive(false);
-             dot.gameObject.SetActive(true);
+             dot.gameObject.SetActive(true); 
         }
     }
     public void changeInteract(string s)

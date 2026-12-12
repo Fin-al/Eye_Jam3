@@ -10,6 +10,7 @@ public class masks : MonoBehaviour
     public static Queue<GameObject> Actions2 = new Queue<GameObject>();
     public GameObject canvas;
     public TMP_Text text;
+    public letterTask letter;
     public string str1 ; public taskManager taskManager;
     //public GameObject label;
     private void Awake()
@@ -30,13 +31,16 @@ public class masks : MonoBehaviour
     }
     private void OnMouseOver()
     {
-        if (closet.interact())
+        
+        if (letter.letter())
         {
+ Debug.Log("LOL");
             canvas.SetActive(true);
             
             text.text = gameObject.name + str1;
             if (Input.GetKeyDown(KeyCode.Mouse0))
             {
+                canvas.SetActive(false);
                 Vector2 findMouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
                 //label.transform.position = findMouse;
                 if (Actions2.Count == 0)
@@ -59,8 +63,8 @@ public class masks : MonoBehaviour
         }
         else
         {
-           
- 
+            canvas.SetActive(false);
+
 
         }
 
@@ -69,6 +73,6 @@ public class masks : MonoBehaviour
     {
         canvas.SetActive(false);
     }
-     
+ 
      
 }

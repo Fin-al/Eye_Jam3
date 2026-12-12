@@ -7,8 +7,9 @@ public class letterTask : MonoBehaviour
     public GameObject taskParent;
     public TMP_Text task;
     public string letter1,letter2,letter3,letter4;
-    private bool isLetter;
+    private bool isLetter,formask;
     public closet closet;
+    
     public torch torch;
     public taskManager taskManager;
     public table table;
@@ -40,7 +41,7 @@ public class letterTask : MonoBehaviour
         ShowInteraction.instance.dotonOrOFF(false);
         isLetter = true;
         closet.changeLetterBool(true);
-        
+        formask = true;
         torch.forCandles(true);
         taskManager.changeTaskbool(true);
         switch (GameManager.gameStatus)
@@ -77,5 +78,10 @@ public class letterTask : MonoBehaviour
                     break;
                 }
         }
+    }
+    public bool letter()
+    {
+        
+        return formask;
     }
 }

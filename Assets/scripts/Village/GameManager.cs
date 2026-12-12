@@ -43,13 +43,20 @@ public class GameManager : MonoBehaviour
             torch.litCandles(true);
             letter.SetActive(false); day2man.SetActive(true);
             day2woman.SetActive(true);
-            day2.SetActive(true);
+            day2.SetActive(true); ChangeLetter(false);
         }
         else if (gameStatus == 3)
         {
             torch.litCandles(true);
-            isLetter = true;
+            isLetter = true; ChangeLetter(false);
+            day3man.SetActive(true);
+            day3woman.SetActive(true);
+            day3.SetActive(true);
            
+        }else if(gameStatus == 4)
+        {
+            torch.litCandles(true);
+            isLetter = true;
         }
         else if (gameStatus == 0)
         {

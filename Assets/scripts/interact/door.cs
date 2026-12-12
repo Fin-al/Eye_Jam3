@@ -157,7 +157,16 @@ public class door : InherInteract
                 }
             case 3:
                 {
-
+                    if (taskManager.bothEmpty())
+                    {
+                        pages = day3;
+                        letterp = true;
+                    }
+                    else if (taskManager.checkClothesAndMasks())
+                    {
+                        pages = day3p; letterp = false;
+                    }
+                    else { pages = day3f; letterp = false; gameManager.count = gameManager.count + 1; Debug.Log("lol"); }
                     break;
                 }
             case 4:
