@@ -3240,21 +3240,33 @@ PrefabInstance:
       propertyPath: m_Name
       value: animal
       objectReference: {fileID: 0}
+    - target: {fileID: 852142949824360688, guid: dfa54014436b9c942814c1e13954035b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: dfa54014436b9c942814c1e13954035b, type: 3}
       propertyPath: m_Name
       value: cultist (1)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: dfa54014436b9c942814c1e13954035b, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1480564387301199291, guid: dfa54014436b9c942814c1e13954035b, type: 3}
       propertyPath: m_Name
       value: stick
       objectReference: {fileID: 0}
+    - target: {fileID: 1480564387301199291, guid: dfa54014436b9c942814c1e13954035b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5577962780068425033, guid: dfa54014436b9c942814c1e13954035b, type: 3}
       propertyPath: m_Name
       value: ugly
+      objectReference: {fileID: 0}
+    - target: {fileID: 5577962780068425033, guid: dfa54014436b9c942814c1e13954035b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9053725298524349519, guid: dfa54014436b9c942814c1e13954035b, type: 3}
       propertyPath: m_Enabled
@@ -4138,6 +4150,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6eb444607ba0e0f4fb1695a7d1eae8ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::garland
+  letter: {fileID: 1507397011}
 --- !u!1 &334124809
 GameObject:
   m_ObjectHideFlags: 0
@@ -4151,7 +4164,7 @@ GameObject:
   - component: {fileID: 334124812}
   - component: {fileID: 334124811}
   m_Layer: 0
-  m_Name: ' wall'
+  m_Name: doorwa;;
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22349,7 +22362,7 @@ MonoBehaviour:
     The Wicker Man is this land''s version of his body.      '
   - 'On his arrival, he has blessed us with heavenly creatures and crops and now
     we offer him a vermin, a traitor to our people.              '
-  - 'Look outside child, and witness the those who will get judged by the lord himself.                 '
+  - 'Look outside child, and witness the  punishment of the Wicker Man.                 '
   - 'Here child, more words from the Wicker Man. Follow these words and salvation
     you shall receive.                     '
   - 
@@ -29790,8 +29803,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.0114918845, y: 0.020000003, z: 0.0127981845}
-  m_Center: {x: 0.00011950785, y: -5.150401e-17, z: 0.0063990923}
+  m_Size: {x: 0.0114918845, y: 0.020000003, z: 0.006519376}
+  m_Center: {x: 0.00011950785, y: -2.2226327e-17, z: 0.003259688}
 --- !u!1 &1667020005
 GameObject:
   m_ObjectHideFlags: 0

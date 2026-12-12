@@ -3,7 +3,7 @@ using UnityEngine.Rendering.Universal;
 
 public class garland : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public letterTask letter;
     void Start()
     {
         
@@ -15,7 +15,7 @@ public class garland : MonoBehaviour
 
         Ray ray = new Ray(transform.position, transform.forward);
         RaycastHit hit;
-        if (Physics.Raycast(ray, out hit, 2f)  )
+        if (Physics.Raycast(ray, out hit, 2f) && letter.letter())
         {
           
             string s = hit.collider.gameObject.name;
