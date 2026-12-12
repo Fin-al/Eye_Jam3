@@ -18,6 +18,8 @@ public class cards : MonoBehaviour
     private void Awake()
     {
         count3 = 0;
+        Actions3.Clear();
+        Actions4.Clear();
         gameObject.SetActive(true);
 
     }

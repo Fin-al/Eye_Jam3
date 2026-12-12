@@ -68,7 +68,7 @@ public class door : InherInteract
                 animator.SetTrigger("DoorOpen");
                 interacting = true;
             }
-            else if (currentPage ==4 && interacting)
+            else if (currentPage == pages.Length-1 && interacting)
             {
                 interacting = false;
                 CloseTerminal();
@@ -178,7 +178,7 @@ public class door : InherInteract
 
     IEnumerator TypeText(string text)
     {
-        while(currentPage !=4){
+        while(currentPage !=pages.Length-1){
         isTyping = true;
         terminalText.text = text;
         terminalText.ForceMeshUpdate();
