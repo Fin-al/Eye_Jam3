@@ -11,5 +11,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Village.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/finalDay.unity
+    guid: da9f21be8e001c94aad9035f60edfad8
+  - enabled: 1
+    path: Assets/Scenes/falseDay.unity
+    guid: 5f9a16208865bf8469f60b6f08726032
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

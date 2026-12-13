@@ -8,7 +8,7 @@ public class MainMenu : MonoBehaviour
     void Start()
     {
         AudioListener.volume = 1f;
-        setting.SetActive(false);
+       
     }
 
     // Update is called once per frame

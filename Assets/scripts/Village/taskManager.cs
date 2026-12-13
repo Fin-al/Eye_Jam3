@@ -64,8 +64,8 @@ public class taskManager : MonoBehaviour
                                   
                     }
                     door.pageZero();
-                    door.changeMan = true;
-                    break;
+                    door.changeMan = true; return t;
+                    
                 }
             case 4:
                 {

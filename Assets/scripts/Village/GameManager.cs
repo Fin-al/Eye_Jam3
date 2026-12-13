@@ -17,7 +17,7 @@ public class GameManager : MonoBehaviour
     [Header("Drag these in")]
     public GameObject day1Man, day2man, day3man;
     public GameObject dayWoman, day2woman, day3woman;
-    public GameObject   day2, day3;
+    public GameObject   day2, day3,day4;
 
     private void Awake()
     {
@@ -57,6 +57,7 @@ public class GameManager : MonoBehaviour
         {
             torch.litCandles(true);
             isLetter = true; ChangeLetter(false);
+            day4.SetActive(true);
         }
         else if (gameStatus == 0)
         {

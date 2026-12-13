@@ -5,6 +5,7 @@ using Unity.VisualScripting.Antlr3.Runtime;
 
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
 
 
 public class door : InherInteract
@@ -101,7 +102,10 @@ public class door : InherInteract
                 ShowInteraction.instance.interact(str, true);
                 if (Input.GetKeyDown(KeyCode.E))
                 {
- 
+                    if(gameManager.count == 3)
+                    {
+                        SceneManager.LoadScene(3);
+                    } else SceneManager.LoadScene(2);
                 }
             }
         }
@@ -128,7 +132,7 @@ public class door : InherInteract
 
     public bool changeMan
     {
-         get { return isSomeoneOutside; } set { isSomeoneOutside = value; } 
+         get { return isSomeoneOutside; } set { isSomeoneOutside = value; knock.Play(); } 
     }
 
     // hook these two up to UI buttons later
