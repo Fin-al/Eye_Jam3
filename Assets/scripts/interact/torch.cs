@@ -56,7 +56,7 @@ public class torch : MonoBehaviour
                             ShowInteraction.instance.interact("torch", true);
                             if (Input.GetKeyDown(KeyCode.E) )
                             {
-                                 
+                                hit.collider.gameObject.GetComponent<AudioSource>().Play();
                                 candle1.SetActive(true);
                                 c1 = true;
                             }
@@ -70,7 +70,7 @@ public class torch : MonoBehaviour
                             ShowInteraction.instance.interact("torch", true);
                             if (Input.GetKeyDown(KeyCode.E) )
                             {
-                                 
+                                hit.collider.gameObject.GetComponent<AudioSource>().Play();
                                 candle2.SetActive(true);
                                 c2 = true;
                             }

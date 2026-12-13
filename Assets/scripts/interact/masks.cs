@@ -12,6 +12,7 @@ public class masks : MonoBehaviour
     public TMP_Text text;
     public letterTask letter;
     public string str1 ; public taskManager taskManager;
+    public Transform player;
     //public GameObject label;
     private void Awake()
     {
@@ -31,8 +32,8 @@ public class masks : MonoBehaviour
     }
     private void OnMouseOver()
     {
-        
-        if (letter.letter())
+        float dist = Vector3.Distance(transform.position, player.position);
+        if (letter.letter() && dist<2)
         {
  Debug.Log("LOL");
             canvas.SetActive(true);

@@ -6,6 +6,7 @@ public class closet : InherInteract
     public Animator animator;
     public GameObject canvas;
     private bool readLetter;
+    public AudioSource audio;
     
     protected void Awake()
     {
@@ -36,6 +37,7 @@ public class closet : InherInteract
                     animator.SetTrigger("ClosetOpen");
                     LookAtObj();
                     interacting = true;
+                    audio.Play();
 
                 }
 
@@ -49,7 +51,7 @@ public class closet : InherInteract
                 animator.ResetTrigger("ClosetOpen");
                 animator.SetTrigger("ClosetClose");
                 MovingAway();
-                
+                audio.Play();
             }
             else if(dist>2f)
             {

@@ -12,7 +12,7 @@ public class GameManager : MonoBehaviour
     public FPSController playerController;
     public torch torch;
     public door door;
-    private bool isLetter;
+    private bool isLetter,isActive;
     private int countfails;
     [Header("Drag these in")]
     public GameObject day1Man, day2man, day3man;
@@ -118,7 +118,7 @@ public class GameManager : MonoBehaviour
     }
     public void PauseGame()
     {
-         
+        
         pauseMenuUI.SetActive(true);   // show pause menu
         if (door.changeMan) { text.SetActive(false); }else { text.SetActive(true); }
         buttons.SetActive(true);
@@ -127,8 +127,13 @@ public class GameManager : MonoBehaviour
         Cursor.lockState = CursorLockMode.None; // unlock mouse
         Cursor.visible = true;
         AudioListener.volume = 0f;
-        playerController.GetComponent<FPSController>().enabled = false;
-         
+        if (playerController.GetComponent<FPSController>().enabled) {
+            playerController.GetComponent<FPSController>().enabled = false;
+        }
+        else
+        {
+             isActive = true;
+        }
 
     }
     public void ResumeGame()
@@ -140,8 +145,10 @@ public class GameManager : MonoBehaviour
         Cursor.lockState = CursorLockMode.Locked; // lock mouse back
         Cursor.visible = false;
         AudioListener.volume = 1f;
-        playerController.GetComponent<FPSController>().enabled = true;
-        
+        if (!isActive)
+        {
+            playerController.GetComponent<FPSController>().enabled = true;
+        }
     }
     public void QuitToMenu()
     {

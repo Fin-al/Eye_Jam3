@@ -9,6 +9,7 @@ public class chalk : MonoBehaviour
     public Material cross, moon, sun, ladder,mat;
     private int ID;
     private bool hasCard,saidIt,sprayed;
+    public AudioSource source;
     void Start()
     {
         
@@ -32,7 +33,7 @@ public class chalk : MonoBehaviour
                     sprayed = true;
                     Quaternion sprayRotation = Quaternion.LookRotation(-hit.normal, Vector3.up);
                     Vector3 sprayPosition = hit.point + (hit.normal * 0.05f);
-
+                    source.Play();
                     ShowInteraction.instance.changeInteract("Press E to Interact");
                     GameObject spawnedSpray = Instantiate(sprayPrefab, sprayPosition, sprayRotation);
                     DecalProjector projector = spawnedSpray.GetComponent<DecalProjector>();

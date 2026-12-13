@@ -13,10 +13,12 @@ public class door : InherInteract
     private Animator animator; public TMP_Text terminalText;
     public Canvas terminalCanvas;
     public letterTask letterTask;
+    private AudioSource source;
     public taskManager taskManager;
     public GameManager gameManager;
+    
     public bed bed;
-
+    public Animator guy;
     // public GameObject doors;
 
 
@@ -41,6 +43,7 @@ public class door : InherInteract
         isSomeoneOutside = true;
         isOpen = false;
         letterp = false;
+        source = GetComponent<AudioSource>();
     }
     void Start()
     {
@@ -66,6 +69,9 @@ public class door : InherInteract
                 OpenTerminal();
                 animator.ResetTrigger("DoorClose");
                 animator.SetTrigger("DoorOpen");
+                guy.SetTrigger("hello");
+                source.Play();
+                 
                 interacting = true;
             }
             else if (currentPage == pages.Length-1 && interacting)
@@ -73,12 +79,14 @@ public class door : InherInteract
                 interacting = false;
                 CloseTerminal();
                 ShowInteraction.instance.changeInteract("Press E to Interact");
+                source.Play();
                 animator.ResetTrigger("DoorOpen");
                 animator.SetTrigger("DoorClose");
                 MovingAway();
                 isSomeoneOutside = false;
                 if(letterp){
-                    letterTask.popLetter();
+                    letterTask.popLetter(); guy.ResetTrigger("hello");
+                    guy.SetTrigger("letter"); guy.SetTrigger("Idle");
                 }
                 else { bed.changeDay(); }
             }
@@ -115,7 +123,7 @@ public class door : InherInteract
     {
         
         StartCoroutine(TypeText(pages[num]));
-
+        
 
     }
     public void pageZero()
