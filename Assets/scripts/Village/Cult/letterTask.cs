@@ -6,8 +6,8 @@ public class letterTask : MonoBehaviour
     public GameManager GameManager;
     public GameObject taskParent;
     public TMP_Text task;
-    public string letter1,letter2,letter3,letter4;
-    private bool isLetter,formask;
+    public string letter1,letter2,letter3,letter4,failed;
+    private bool isLetter,formask,finalDay;
     public closet closet;
     
     public torch torch;
@@ -40,48 +40,62 @@ public class letterTask : MonoBehaviour
         ShowInteraction.instance.interact("task", true);
         ShowInteraction.instance.dotonOrOFF(false);
         isLetter = true;
-        closet.changeLetterBool(true);
-        formask = true;
-        torch.forCandles(true);
-        taskManager.changeTaskbool(true);
-        switch (GameManager.gameStatus)
+        if (GameManager.gameStatus != 4)
         {
-            case 1:
-                {
-                    torch.forCandles(true);
-                    task.text = letter1;
-                    break;
-                }
-                case 2:
-                {
-                    table.changeLetterBool(true);
-                    task.text = letter2;
-                    break;
-                }
-            case 3:
-                {
-                    task.text = letter3;
-                    break;
-                }
-            case 4:
-                {
-                    task.text = letter4;
-                    break;
-                }
-                default:
-                {
-                    ShowInteraction.instance.changeInteract("Press E to Interact");
-                    Debug.Log("ress 34");
-                    taskParent.SetActive(false);
-                    ShowInteraction.instance.interact("task", false);
-                    ShowInteraction.instance.dotonOrOFF(true);
-                    break;
-                }
+           
+            closet.changeLetterBool(true);
+            formask = true;
+            torch.forCandles(true);
+            taskManager.changeTaskbool(true);
         }
+            switch (GameManager.gameStatus)
+            {
+                case 1:
+                    {
+                        torch.forCandles(true);
+                        task.text = letter1;
+                        break;
+                    }
+                case 2:
+                    {
+                        table.changeLetterBool(true);
+                        task.text = letter2;
+                        break;
+                    }
+                case 3:
+                    {
+                        task.text = letter3;
+                        break;
+                    }
+                case 4:
+                    {
+                        if (GameManager.count == 3)
+                        {
+                            task.text = failed;
+                        }
+                        else task.text = letter4;
+                        finalDay = true;
+                        break;
+                    }
+                default:
+                    {
+                        ShowInteraction.instance.changeInteract("Press E to Interact");
+                        Debug.Log("ress 34");
+                        taskParent.SetActive(false);
+                        ShowInteraction.instance.interact("task", false);
+                        ShowInteraction.instance.dotonOrOFF(true);
+                        break;
+                    }
+            }
+        
     }
     public bool letter()
     {
         
         return formask;
+    }
+    public bool returnDay()
+    {
+        return finalDay;
     }
 }

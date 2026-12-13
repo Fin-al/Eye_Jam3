@@ -56,7 +56,7 @@ public class GameManager : MonoBehaviour
         }else if(gameStatus == 4)
         {
             torch.litCandles(true);
-            isLetter = true;
+            isLetter = true; ChangeLetter(false);
         }
         else if (gameStatus == 0)
         {
@@ -120,7 +120,7 @@ public class GameManager : MonoBehaviour
     {
         
         pauseMenuUI.SetActive(true);   // show pause menu
-        if (door.changeMan) { text.SetActive(false); }else { text.SetActive(true); }
+        if (door.changeMan && gameStatus!=4) { text.SetActive(false); }else { text.SetActive(true); }
         buttons.SetActive(true);
         Time.timeScale = 0f;           // freeze game
         isPaused = true;
@@ -138,7 +138,7 @@ public class GameManager : MonoBehaviour
     }
     public void ResumeGame()
     {
-        pauseMenuUI.SetActive(false); if (door.changeMan) { text.SetActive(true); } else { text.SetActive(false); }
+        pauseMenuUI.SetActive(false); if (door.changeMan || gameStatus == 4) { text.SetActive(true); } else { text.SetActive(false); }
         buttons.SetActive(false);
         Time.timeScale = 1f;           // unfreeze game
         isPaused = false;

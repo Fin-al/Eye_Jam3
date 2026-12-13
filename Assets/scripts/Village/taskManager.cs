@@ -6,7 +6,7 @@ public class taskManager : MonoBehaviour
     public torch torch;
     public letterTask letterTask;
     public chalk chalk;
-     
+    public garland garland;
     public door door;
     private bool task;
     private string c;
@@ -26,6 +26,10 @@ public class taskManager : MonoBehaviour
             task = false;
         }
         else if (!string.IsNullOrWhiteSpace(c) && !string.IsNullOrWhiteSpace(m) && task && chalk.getID() !=0 && GameManager.gameStatus == 2)
+        {
+            checkClothesAndMasks();
+            task = false;
+        } else if(!string.IsNullOrWhiteSpace(c) && !string.IsNullOrWhiteSpace(m) && task &&  garland.getCount() ==3 && GameManager.gameStatus == 3)
         {
             checkClothesAndMasks();
             task = false;
@@ -53,9 +57,14 @@ public class taskManager : MonoBehaviour
                     }
                     break;
                 }
-            case 3:
-                {
-
+            case 3: {
+                    if (c.Equals("Feather") && m.Equals("ugly"))
+                    {
+                        t = true;
+                                  
+                    }
+                    door.pageZero();
+                    door.changeMan = true;
                     break;
                 }
             case 4:
@@ -89,7 +98,7 @@ public class taskManager : MonoBehaviour
         {
             door.pageZero();
             door.changeMan = true; 
-        }
+        } 
         return false;
     }
     public void getmask(string s)

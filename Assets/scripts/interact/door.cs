@@ -16,7 +16,7 @@ public class door : InherInteract
     private AudioSource source;
     public taskManager taskManager;
     public GameManager gameManager;
-    
+    public AudioSource knock;
     public bed bed;
     public Animator guy;
     // public GameObject doors;
@@ -44,17 +44,19 @@ public class door : InherInteract
         isOpen = false;
         letterp = false;
         source = GetComponent<AudioSource>();
+        
     }
     void Start()
     {
         player = mainCamera.transform;
         terminalCanvas.gameObject.SetActive(false);
+        if(GameManager.gameStatus != 4) { knock.Play(); }
     }
     protected virtual void Update()
     {
 
         float dist = Vector3.Distance(transform.position, player.position);
-        if (dist <= interactRange && isSomeoneOutside)
+        if (dist <= interactRange && isSomeoneOutside && GameManager.gameStatus!=4)
         {
             if(!interacting){
                 ShowInteraction.instance.interact(str, true);
@@ -91,6 +93,17 @@ public class door : InherInteract
                 else { bed.changeDay(); }
             }
 
+        }else if(dist <= interactRange  && GameManager.gameStatus == 4)
+        {
+            if (letterTask.returnDay())
+            {
+                ShowInteraction.instance.changeInteract("Press E to Face The End");
+                ShowInteraction.instance.interact(str, true);
+                if (Input.GetKeyDown(KeyCode.E))
+                {
+ 
+                }
+            }
         }
         else
         {
