@@ -8,7 +8,7 @@ public class MainMenu : MonoBehaviour
     void Start()
     {
         AudioListener.volume = 1f;
-       
+        Screen.SetResolution(1920, 1080, FullScreenMode.FullScreenWindow);
     }
 
     // Update is called once per frame

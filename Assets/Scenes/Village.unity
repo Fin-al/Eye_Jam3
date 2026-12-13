@@ -2391,7 +2391,7 @@ Transform:
   m_GameObject: {fileID: 145024064}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 8.261001, y: 0, z: 5.3269997}
+  m_LocalPosition: {x: 8.797, y: -0, z: 5.278}
   m_LocalScale: {x: 100, y: 99.999985, z: 99.999985}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18660,7 +18660,7 @@ Transform:
   m_GameObject: {fileID: 1036333022}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.743, y: 1.043, z: -10.196}
+  m_LocalPosition: {x: -14.309, y: 1.043, z: -12.524}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -23258,7 +23258,7 @@ MonoBehaviour:
   - 
   day3f:
   - 'We know what you are. You can''t hide from us. You can''t outrun us. Rest, because
-    its all you can do for now.              '
+    its all you can do for now.                                                                                 '
   - 
   dayDead:
   - 
@@ -35052,7 +35052,7 @@ Transform:
   m_GameObject: {fileID: 1956168756}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: 14.548, y: -0.001, z: -0.435}
+  m_LocalPosition: {x: 14.376, y: 0.812, z: -1.568}
   m_LocalScale: {x: 100, y: 99.999985, z: 99.999985}
   m_ConstrainProportionsScale: 0
   m_Children: []
